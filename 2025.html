@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>2025 청년부 회계 장부</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .tab-btn-active {
+      background-color: #ffffff;
+      color: #0f172a;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900">
+
+  <!-- 비밀번호 잠금 화면 -->
+  <div id="lockScreen" class="hidden min-h-screen flex items-center justify-center p-4 bg-gradient-to-b from-slate-100 to-slate-200/70">
+    <div class="w-full max-w-sm bg-white rounded-2xl shadow-lg border border-slate-200/80 p-6 sm:p-7">
+      <div class="flex items-center justify-center w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 mx-auto mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+        </svg>
+      </div>
+      <div class="text-center mb-6">
+        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 mb-2">
+          읽기 전용 · 암호화 보호
+        </span>
+        <h1 class="text-xl font-bold text-slate-900">2025 청년부 회계 장부</h1>
+        <p class="text-sm text-slate-500 mt-1">열람 비밀번호를 입력하면 최신 장부를 확인할 수 있습니다.</p>
+      </div>
+
+      <form id="unlockForm" class="space-y-3">
+        <div>
+          <label for="pwInput" class="block text-xs font-medium text-slate-600 mb-1.5">열람 비밀번호</label>
+          <input
+            id="pwInput"
+            type="password"
+            autocomplete="off"
+            placeholder="비밀번호 입력"
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-base focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"
+          />
+        </div>
+        <p id="pwError" class="text-xs text-rose-600 font-medium hidden">비밀번호가 일치하지 않습니다.</p>
+        <button
+          id="unlockBtn"
+          type="submit"
+          class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-semibold text-sm transition shadow-sm"
+        >
+          보고서 열기
+        </button>
+      </form>
+      <div id="lockYearWrap" class="hidden mt-4 pt-3 border-t border-slate-100 flex items-center justify-center gap-2">
+        <label for="lockYearSelect" class="text-xs text-slate-500">다른 연도 보기</label>
+        <select
+          id="lockYearSelect"
+          aria-label="다른 연도 선택"
+          class="px-2.5 py-1 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer"
+        ></select>
+      </div>
+      <p class="text-[11px] text-slate-400 text-center mt-3">최종 갱신: 2026.12.18 08:54</p>
+    </div>
+  </div>
+
+  <!-- 메인 모바일 보고서 화면 -->
+  <div id="appScreen" class="hidden min-h-screen flex flex-col">
+    <header class="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-slate-200">
+      <div class="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+        <div class="min-w-0">
+          <h1 id="headerTitle" class="text-base sm:text-lg font-bold text-slate-900 truncate">2025 청년부 회계 장부</h1>
+          <p id="headerMeta" class="text-xs text-slate-500 mt-0.5">최종 갱신: 2026.12.18 08:54 · 읽기 전용</p>
+        </div>
+        <div class="shrink-0 flex items-center gap-1.5">
+          <select
+            id="yearSelect"
+            aria-label="연도 선택"
+            class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 hover:bg-indigo-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition cursor-pointer"
+          ></select>
+          <button
+            id="lockBtn"
+            type="button"
+            class="hidden shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 transition"
+          >
+            잠금
+          </button>
+        </div>
+      </div>
+
+      <div class="max-w-2xl mx-auto px-4 pb-3">
+        <div class="grid grid-cols-4 gap-1 p-1 rounded-xl bg-slate-100" role="tablist">
+          <button type="button" data-tab="ledger" class="tab-btn tab-btn-active py-2 px-1 rounded-lg text-[11px] sm:text-sm font-semibold transition whitespace-nowrap">월별 내역</button>
+          <button type="button" data-tab="budget" class="tab-btn py-2 px-1 rounded-lg text-[11px] sm:text-sm font-semibold text-slate-500 hover:text-slate-800 transition whitespace-nowrap">예산 현황</button>
+          <button type="button" data-tab="claimable" class="tab-btn py-2 px-1 rounded-lg text-[11px] sm:text-sm font-semibold text-slate-500 hover:text-slate-800 transition whitespace-nowrap">청구 가능 예산</button>
+          <button type="button" data-tab="chart" class="tab-btn py-2 px-1 rounded-lg text-[11px] sm:text-sm font-semibold text-slate-500 hover:text-slate-800 transition whitespace-nowrap">월별 추이</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-2xl w-full mx-auto px-4 py-4 space-y-4">
+      <section id="tab-ledger" class="space-y-4">
+        <div id="monthBar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div class="bg-white rounded-xl p-3.5 border border-slate-200/80 shadow-sm">
+            <div class="text-xs font-medium text-slate-500">전월이월</div>
+            <div id="cardCarry" class="text-base sm:text-lg font-bold text-slate-800 mt-1 tabular-nums">0원</div>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-slate-200/80 shadow-sm">
+            <div class="text-xs font-medium text-slate-500">이달 수입</div>
+            <div id="cardIncome" class="text-base sm:text-lg font-bold text-emerald-600 mt-1 tabular-nums">0원</div>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-slate-200/80 shadow-sm">
+            <div class="text-xs font-medium text-slate-500">이달 지출</div>
+            <div id="cardExpense" class="text-base sm:text-lg font-bold text-rose-600 mt-1 tabular-nums">0원</div>
+          </div>
+          <div class="bg-indigo-600 rounded-xl p-3.5 text-white shadow-sm">
+            <div class="text-xs font-medium text-indigo-100">월말 잔액</div>
+            <div id="cardBalance" class="text-base sm:text-lg font-bold mt-1 tabular-nums">0원</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-3 border border-slate-200/80 shadow-sm space-y-2.5">
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="적요 또는 예산항목 검색…"
+              class="flex-1 px-3.5 py-2 text-sm rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+            />
+            <select
+              id="categorySelect"
+              class="sm:w-44 px-3 py-2 text-sm rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+            >
+              <option value="">전체 예산항목</option>
+            </select>
+          </div>
+          <div class="flex items-center justify-between text-xs text-slate-500 px-0.5">
+            <span id="filterSummary">0건</span>
+            <button id="resetFilterBtn" type="button" class="text-indigo-600 font-medium hover:underline hidden">필터 초기화</button>
+          </div>
+        </div>
+
+        <div id="entryList" class="space-y-2"></div>
+      </section>
+
+      <section id="tab-budget" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm">
+          <div class="flex items-baseline justify-between gap-2">
+            <div>
+              <div class="text-xs font-medium text-slate-500">연간 총예산 집행률</div>
+              <div id="budgetTotalRatio" class="text-2xl font-bold text-slate-900 mt-0.5 tabular-nums">0%</div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-slate-500">남은 예산</div>
+              <div id="budgetTotalRemain" class="text-base font-bold text-indigo-600 tabular-nums">0원</div>
+            </div>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mt-3">
+            <div id="budgetTotalBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div class="flex justify-between text-xs text-slate-500 mt-2 tabular-nums">
+            <span id="budgetTotalUsed">사용 0원</span>
+            <span id="budgetTotalAll">총예산 0원</span>
+          </div>
+        </div>
+        <div id="budgetList" class="space-y-2.5"></div>
+      </section>
+
+      <section id="tab-claimable" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm">
+          <div class="flex items-baseline justify-between gap-2">
+            <div>
+              <div class="text-xs font-medium text-slate-500">연간 청구 가능 예산</div>
+              <div id="claimableTotalAvail" class="text-2xl font-bold text-indigo-600 mt-0.5 tabular-nums">0원</div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-slate-500">청구율</div>
+              <div id="claimableTotalRatio" class="text-base font-bold text-slate-900 tabular-nums">0%</div>
+            </div>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mt-3">
+            <div id="claimableTotalBar" class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div class="flex justify-between text-xs text-slate-500 mt-2 tabular-nums">
+            <span id="claimableTotalRequested">누적 청구 0원</span>
+            <span id="claimableTotalAll">총예산 0원</span>
+          </div>
+        </div>
+        <div id="claimableList" class="space-y-2.5"></div>
+      </section>
+
+      <section id="tab-chart" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm">
+          <div class="mb-3">
+            <h2 class="text-sm font-bold text-slate-900">월별 수입 · 지출 및 잔액 추이</h2>
+            <p class="text-xs text-slate-500 mt-0.5">막대는 월별 수입·지출, 선은 월말 잔액 흐름입니다.</p>
+          </div>
+          <div class="relative h-72">
+            <canvas id="trendChart"></canvas>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-sm overflow-x-auto">
+          <h3 class="text-sm font-bold text-slate-900 mb-3">월별 요약표</h3>
+          <table class="w-full text-xs sm:text-sm text-right">
+            <thead>
+              <tr class="border-b border-slate-200 text-slate-500">
+                <th class="py-2 text-left font-semibold">월</th>
+                <th class="py-2 font-semibold">수입</th>
+                <th class="py-2 font-semibold">지출</th>
+                <th class="py-2 font-semibold">월말 잔액</th>
+              </tr>
+            </thead>
+            <tbody id="monthlyTableBody" class="divide-y divide-slate-100 tabular-nums"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="max-w-2xl w-full mx-auto px-4 py-6 text-center text-xs text-slate-400 space-y-1">
+      <p>청년부 회계 통합 프로그램에서 자동 생성된 읽기 전용 보고서입니다.</p>
+      <p>결제자 실명·계좌번호·영수증 사진은 개인정보 보호를 위해 자동 제외되었습니다.</p>
+    </footer>
+  </div>
+
+  <script>
+    const CURRENT_YEAR = 2025;
+    const INITIAL_YEARS = [{"year":2025,"file":"2025.html","title":"청년부 회계 장부","updatedAt":"2026.12.18 08:54"}];
+    const PAYLOAD = {"encrypted":false,"data":{"title":"청년부 회계 장부","year":2025,"updatedAt":"2026.12.18 08:54","defaultMonth":11,"months":[{"month":1,"carry":0,"income":100000,"expense":864480,"endBalance":-764480,"rows":[{"day":3,"category":"순모임","summary":"순모임 간식","income":0,"expense":18020,"balance":-18020},{"day":9,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":56100,"balance":-74120},{"day":16,"category":"리더수련회","summary":"리더수련회 현수막","income":0,"expense":16500,"balance":-90620},{"day":23,"category":"리더수련회","summary":"리더수련회 1일차 저녁식사","income":0,"expense":98000,"balance":-188620},{"day":23,"category":"리더수련회","summary":"리더수련회 간식","income":0,"expense":18500,"balance":-207120},{"day":23,"category":"리더수련회","summary":"리더수련회 간식","income":0,"expense":5000,"balance":-212120},{"day":24,"category":"리더수련회","summary":"리더수련회 2일차 아침식사","income":0,"expense":70000,"balance":-282120},{"day":24,"category":"리더수련회","summary":"리더수련회 2일차 점심식사","income":0,"expense":76000,"balance":-358120},{"day":24,"category":"리더수련회","summary":"리더수련회 숙박비","income":0,"expense":385000,"balance":-743120},{"day":25,"category":"리더수련회","summary":"리더수련회 주유비","income":0,"expense":30000,"balance":-773120},{"day":25,"category":"","summary":"생일자 케익 참조","income":100000,"expense":0,"balance":-673120},{"day":30,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":43100,"balance":-716220},{"day":30,"category":"생일자","summary":"2월 생일자 선물","income":0,"expense":48260,"balance":-764480}]},{"month":2,"carry":-764480,"income":4115000,"expense":2974640,"endBalance":375880,"rows":[{"day":1,"category":"생일자","summary":"생일자 선물","income":0,"expense":103300,"balance":-867780},{"day":6,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":36400,"balance":-904180},{"day":9,"category":"겨울수련회","summary":"겨울수련회 단체티 배송비","income":0,"expense":25000,"balance":-929180},{"day":9,"category":"겨울수련회","summary":"겨울수련회 현수막","income":0,"expense":17730,"balance":-946910},{"day":9,"category":"겨울수련회","summary":"겨울수련회 단체티 추가 구매","income":0,"expense":118400,"balance":-1065310},{"day":10,"category":"","summary":"청년부 예산 청구","income":2995000,"expense":0,"balance":1929690},{"day":11,"category":"겨울수련회","summary":"겨울수련회 레크레이션 사은품","income":0,"expense":40000,"balance":1889690},{"day":11,"category":"겨울수련회","summary":"겨울수련회 레크레이션 물품","income":0,"expense":123040,"balance":1766650},{"day":11,"category":"겨울수련회","summary":"겨울수련회 음식재료","income":0,"expense":808510,"balance":958140},{"day":11,"category":"겨울수련회","summary":"겨울수련회 여행자 보험","income":0,"expense":123370,"balance":834770},{"day":12,"category":"겨울수련회","summary":"겨울수련회 음식 재료","income":0,"expense":94580,"balance":740190},{"day":12,"category":"겨울수련회","summary":"겨울수련회 물품","income":0,"expense":7800,"balance":732390},{"day":12,"category":"겨울수련회","summary":"겨울수련회 음식","income":0,"expense":21120,"balance":711270},{"day":13,"category":"겨울수련회","summary":"겨울수련회 음식 재료","income":0,"expense":36760,"balance":674510},{"day":14,"category":"겨울수련회","summary":"겨울수련회 회비","income":720000,"expense":0,"balance":1394510},{"day":14,"category":"겨울수련회","summary":"겨울수련회 점심 식사","income":0,"expense":512000,"balance":882510},{"day":14,"category":"겨울수련회","summary":"겨울수련회 야외 활동비","income":0,"expense":77000,"balance":805510},{"day":14,"category":"겨울수련회","summary":"겨울수련회 야외 활동비","income":0,"expense":60000,"balance":745510},{"day":14,"category":"겨울수련회","summary":"겨울수련회 야외 활동비","income":0,"expense":57500,"balance":688010},{"day":14,"category":"겨울수련회","summary":"겨울수련회 야외 활동비","income":0,"expense":59000,"balance":629010},{"day":14,"category":"겨울수련회","summary":"겨울수련회 야외 활동비","income":0,"expense":59500,"balance":569510},{"day":14,"category":"겨울수련회","summary":"겨울수련회 시설 사용료","income":0,"expense":100000,"balance":469510},{"day":15,"category":"겨울수련회","summary":"겨울수련회 주유비","income":0,"expense":50000,"balance":419510},{"day":17,"category":"겨울수련회","summary":"겨울수련회 주유비","income":0,"expense":50000,"balance":369510},{"day":19,"category":"겨울수련회","summary":"겨울수련회 택배비","income":0,"expense":5900,"balance":363610},{"day":20,"category":"겨울수련회","summary":"겨울수련회 사은품 봉투","income":0,"expense":6930,"balance":356680},{"day":22,"category":"","summary":"겨울수련회 찬조","income":300000,"expense":0,"balance":656680},{"day":22,"category":"","summary":"생일자 찬조","income":100000,"expense":0,"balance":756680},{"day":22,"category":"겨울수련회","summary":"겨울수련회 레크레이션 사은품","income":0,"expense":20000,"balance":736680},{"day":23,"category":"겨울수련회","summary":"겨울수련회 버스 대절비","income":0,"expense":300000,"balance":436680},{"day":23,"category":"생일자","summary":"생일자 선물","income":0,"expense":26000,"balance":410680},{"day":27,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":34800,"balance":375880}]},{"month":3,"carry":375880,"income":833241,"expense":383460,"endBalance":825661,"rows":[{"day":1,"category":"생일자","summary":"생일자 케익","income":0,"expense":105900,"balance":269980},{"day":2,"category":"군복무자","summary":"군입대자 선물","income":0,"expense":16360,"balance":253620},{"day":11,"category":"","summary":"청년부 예산 청구","income":303000,"expense":0,"balance":556620},{"day":13,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":79800,"balance":476820},{"day":15,"category":"토너먼트대회","summary":"토너먼트대회 물품","income":0,"expense":36400,"balance":440420},{"day":17,"category":"","summary":"청년부 예산 청구","income":230000,"expense":0,"balance":670420},{"day":18,"category":"","summary":"겨울수련회 버스 대절비 지원","income":300000,"expense":0,"balance":970420},{"day":21,"category":"","summary":"예금 이자","income":241,"expense":0,"balance":970661},{"day":22,"category":"토너먼트대회","summary":"토너먼트대회 우승 상금","income":0,"expense":60000,"balance":910661},{"day":27,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":85000,"balance":825661}]},{"month":4,"carry":825661,"income":521000,"expense":276670,"endBalance":1069991,"rows":[{"day":2,"category":"문화읽기","summary":"동현 시네마 간식","income":0,"expense":47430,"balance":778231},{"day":10,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":55200,"balance":723031},{"day":16,"category":"","summary":"청년부 예산 청구","income":521000,"expense":0,"balance":1244031},{"day":19,"category":"순모임","summary":"순모임 간식","income":0,"expense":30100,"balance":1213931},{"day":24,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":66200,"balance":1147731},{"day":26,"category":"순모임","summary":"순모임 간식","income":0,"expense":9260,"balance":1138471},{"day":26,"category":"순모임","summary":"순모임 간식","income":0,"expense":54500,"balance":1083971},{"day":30,"category":"생일자","summary":"생일자 선물","income":0,"expense":13980,"balance":1069991}]},{"month":5,"carry":1069991,"income":100000,"expense":895500,"endBalance":274491,"rows":[{"day":2,"category":"","summary":"생일자 케익 찬조","income":100000,"expense":0,"balance":1169991},{"day":2,"category":"야유회","summary":"야유회 점심 식사","income":0,"expense":85000,"balance":1084991},{"day":2,"category":"야유회","summary":"야유회 점심 식사","income":0,"expense":63600,"balance":1021391},{"day":2,"category":"야유회","summary":"야유회 간식","income":0,"expense":25300,"balance":996091},{"day":2,"category":"야유회","summary":"야유회 간식","income":0,"expense":42000,"balance":954091},{"day":2,"category":"야유회","summary":"야유회 간식","income":0,"expense":5700,"balance":948391},{"day":3,"category":"생일자","summary":"생일자 케익","income":0,"expense":102300,"balance":846091},{"day":8,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":31500,"balance":814591},{"day":11,"category":"여름수련회","summary":"여름수련회 단체티","income":0,"expense":268800,"balance":545791},{"day":11,"category":"예비비","summary":"동현가족찬양대회 소품","income":0,"expense":90000,"balance":455791},{"day":22,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":51000,"balance":404791},{"day":24,"category":"순모임","summary":"순모임 간식","income":0,"expense":56200,"balance":348591},{"day":24,"category":"순모임","summary":"순모임 간식","income":0,"expense":27900,"balance":320691},{"day":31,"category":"순모임","summary":"순모임 간식","income":0,"expense":28000,"balance":292691},{"day":31,"category":"순모임","summary":"순모임 간식","income":0,"expense":11500,"balance":281191},{"day":31,"category":"순모임","summary":"순모임 간식","income":0,"expense":6700,"balance":274491}]},{"month":6,"carry":274491,"income":100215,"expense":379100,"endBalance":-4394,"rows":[{"day":2,"category":"생일자","summary":"생일자 선물","income":0,"expense":26400,"balance":248091},{"day":3,"category":"생일자","summary":"생일자 선물","income":0,"expense":19800,"balance":228291},{"day":4,"category":"여름수련회","summary":"여름수련회 답사 식사","income":0,"expense":59000,"balance":169291},{"day":7,"category":"","summary":"생일자 케익 찬조","income":100000,"expense":0,"balance":269291},{"day":7,"category":"생일자","summary":"생일자 케익","income":0,"expense":91300,"balance":177991},{"day":12,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":54300,"balance":123691},{"day":14,"category":"순모임","summary":"순모임 간식","income":0,"expense":32600,"balance":91091},{"day":20,"category":"","summary":"예금 이자","income":215,"expense":0,"balance":91306},{"day":21,"category":"순모임","summary":"순모임 간식","income":0,"expense":55900,"balance":35406},{"day":26,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":36500,"balance":-1094},{"day":26,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":3300,"balance":-4394}]},{"month":7,"carry":-4394,"income":4282000,"expense":3579073,"endBalance":698533,"rows":[{"day":1,"category":"생일자","summary":"생일자 케익 찬조","income":100000,"expense":0,"balance":95606},{"day":4,"category":"생일자","summary":"생일자 선물","income":0,"expense":16920,"balance":78686},{"day":5,"category":"생일자","summary":"생일자 케익","income":0,"expense":100300,"balance":-21614},{"day":5,"category":"여름수련회","summary":"여름수련회 홍보물","income":0,"expense":2500,"balance":-24114},{"day":5,"category":"여름수련회","summary":"여름수련회 물품","income":0,"expense":124990,"balance":-149104},{"day":7,"category":"여름수련회","summary":"여름수련회 티셔츠","income":0,"expense":72000,"balance":-221104},{"day":7,"category":"","summary":"청년부 예산 청구","income":552000,"expense":0,"balance":330896},{"day":8,"category":"여름수련회","summary":"여름수련회 현수막","income":0,"expense":56323,"balance":274573},{"day":10,"category":"마중물기도회","summary":"마중물기도회 식사","income":0,"expense":40000,"balance":234573},{"day":10,"category":"여름수련회","summary":"여름수련회 물품","income":0,"expense":11150,"balance":223423},{"day":10,"category":"여름수련회","summary":"여름수련회 물품","income":0,"expense":16700,"balance":206723},{"day":11,"category":"여름수련회","summary":"여름수련회 답사 유류비","income":0,"expense":30000,"balance":176723},{"day":11,"category":"여름수련회","summary":"여름수련회 답사 식사","income":0,"expense":73400,"balance":103323},{"day":12,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":178760,"balance":-75437},{"day":12,"category":"순모임","summary":"순모임 간식","income":0,"expense":21000,"balance":-96437},{"day":12,"category":"여름수련회","summary":"여름수련회 레크레이션","income":0,"expense":6000,"balance":-102437},{"day":13,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":65500,"balance":-167937},{"day":13,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":40300,"balance":-208237},{"day":14,"category":"","summary":"청년부 예산 청구","income":960000,"expense":0,"balance":751763},{"day":15,"category":"","summary":"여름수련회 회비","income":800000,"expense":0,"balance":1551763},{"day":15,"category":"여름수련회","summary":"여름수련회 여행자보험","income":0,"expense":69700,"balance":1482063},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":754710,"balance":727353},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":28970,"balance":698383},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":75950,"balance":622433},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":33840,"balance":588593},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":31530,"balance":557063},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":17400,"balance":539663},{"day":15,"category":"여름수련회","summary":"여름수련회 식료품","income":0,"expense":102930,"balance":436733},{"day":16,"category":"여름수련회","summary":"여름수련회 1일차 식사","income":0,"expense":245000,"balance":191733},{"day":17,"category":"여름수련회","summary":"여름수련회 2일차 간식","income":0,"expense":107000,"balance":84733},{"day":17,"category":"여름수련회","summary":"여름수련회 2일차 간식","income":0,"expense":10000,"balance":74733},{"day":17,"category":"여름수련회","summary":"여름수련회 2일차 간식","income":0,"expense":16000,"balance":58733},{"day":18,"category":"여름수련회","summary":"여름수련회 3일차 간식","income":0,"expense":160000,"balance":-101267},{"day":18,"category":"여름수련회","summary":"여름수련회 3일차 식사","income":0,"expense":54000,"balance":-155267},{"day":18,"category":"여름수련회","summary":"여름수련회 3일차 식사","income":0,"expense":105000,"balance":-260267},{"day":18,"category":"여름수련회","summary":"여름수련회 3일차 식사","income":0,"expense":246000,"balance":-506267},{"day":19,"category":"","summary":"여름수련회 찬조","income":1000000,"expense":0,"balance":493733},{"day":19,"category":"여름수련회","summary":"여름수련회 유류비","income":0,"expense":50000,"balance":443733},{"day":19,"category":"여름수련회","summary":"여름수련회 버스대절비","income":0,"expense":380000,"balance":63733},{"day":19,"category":"임원모임","summary":"임원 회의 식사","income":0,"expense":66800,"balance":-3067},{"day":20,"category":"군복무자","summary":"군 입대자 선물","income":0,"expense":22400,"balance":-25467},{"day":21,"category":"","summary":"청년부 예산 청구","income":870000,"expense":0,"balance":844533},{"day":24,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":80100,"balance":764433},{"day":24,"category":"여름수련회","summary":"여름수련회 유류비","income":0,"expense":50000,"balance":714433},{"day":31,"category":"생일자","summary":"생일자 선물","income":0,"expense":15900,"balance":698533}]},{"month":8,"carry":698533,"income":1590000,"expense":881265,"endBalance":1407268,"rows":[{"day":1,"category":"","summary":"생일차 케익 찬조","income":100000,"expense":0,"balance":798533},{"day":1,"category":"겨울수련회","summary":"27 겨울수련회 답사 식사","income":0,"expense":90000,"balance":708533},{"day":1,"category":"겨울수련회","summary":"27 겨울수련회 답사 간식","income":0,"expense":18500,"balance":690033},{"day":2,"category":"생일자","summary":"생일자 케익","income":0,"expense":103200,"balance":586833},{"day":2,"category":"여름수련회","summary":"여름수련회 찬조 감사 선물","income":0,"expense":46200,"balance":540633},{"day":4,"category":"","summary":"청년부 예산 청구","income":930000,"expense":0,"balance":1470633},{"day":6,"category":"겨울수련회","summary":"27 겨울수련회 장소 예약금","income":0,"expense":80900,"balance":1389733},{"day":21,"category":"야유회","summary":"야유회 이용권 구매","income":0,"expense":343365,"balance":1046368},{"day":22,"category":"","summary":"성경학교 교사 격려금","income":560000,"expense":0,"balance":1606368},{"day":23,"category":"순모임","summary":"순모임 간식","income":0,"expense":13900,"balance":1592468},{"day":23,"category":"순모임","summary":"순모임 간식","income":0,"expense":17400,"balance":1575068},{"day":23,"category":"순모임","summary":"순모임 간식","income":0,"expense":38700,"balance":1536368},{"day":30,"category":"순모임","summary":"순모임 간식","income":0,"expense":27200,"balance":1509168},{"day":30,"category":"순모임","summary":"순모임 간식","income":0,"expense":34100,"balance":1475068},{"day":30,"category":"생일자","summary":"생일자 선물","income":0,"expense":13800,"balance":1461268},{"day":30,"category":"생일자","summary":"생일자 선물","income":0,"expense":13800,"balance":1447468},{"day":30,"category":"생일자","summary":"생일자 선물","income":0,"expense":13800,"balance":1433668},{"day":30,"category":"생일자","summary":"선물 쇼핑백","income":0,"expense":26400,"balance":1407268}]},{"month":9,"carry":1407268,"income":1533174,"expense":2658200,"endBalance":282242,"rows":[{"day":1,"category":"","summary":"청년부 예산 청구","income":522000,"expense":0,"balance":1929268},{"day":3,"category":"여름수련회","summary":"27 여름수련회 예약금","income":0,"expense":1100000,"balance":829268},{"day":4,"category":"","summary":"여름 수련회 자량 지원비","income":300000,"expense":0,"balance":1129268},{"day":6,"category":"","summary":"생일자 케익 찬조","income":100000,"expense":0,"balance":1229268},{"day":6,"category":"생일자","summary":"생일자 케익","income":0,"expense":109500,"balance":1119768},{"day":11,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":73200,"balance":1046568},{"day":11,"category":"야유회","summary":"야유회 게임 물품","income":0,"expense":79100,"balance":967468},{"day":14,"category":"야유회","summary":"야유회 상품","income":0,"expense":401300,"balance":566168},{"day":18,"category":"야유회","summary":"야유회 진행 물품","income":0,"expense":56160,"balance":510008},{"day":18,"category":"야유회","summary":"야유회 진행 물품","income":0,"expense":5740,"balance":504268},{"day":19,"category":"","summary":"예금 이자","income":594,"expense":0,"balance":504862},{"day":19,"category":"야유회","summary":"야유회 식사","income":0,"expense":183000,"balance":321862},{"day":19,"category":"야유회","summary":"야유회 간식","income":0,"expense":43200,"balance":278662},{"day":21,"category":"","summary":"야유회 상품 환불","income":31410,"expense":0,"balance":310072},{"day":21,"category":"","summary":"야유회 상품 환불","income":29170,"expense":0,"balance":339242},{"day":22,"category":"","summary":"청년부 예산 청구","income":550000,"expense":0,"balance":889242},{"day":24,"category":"여름수련회","summary":"여름수련회 교사 격려금","income":0,"expense":560000,"balance":329242},{"day":29,"category":"생일자","summary":"생일자 선물","income":0,"expense":47000,"balance":282242}]},{"month":10,"carry":282242,"income":727840,"expense":419180,"endBalance":590902,"rows":[{"day":4,"category":"","summary":"생일자 케익 찬조","income":100000,"expense":0,"balance":382242},{"day":4,"category":"생일자","summary":"생일자 케익","income":0,"expense":106000,"balance":276242},{"day":6,"category":"","summary":"청년부 예산 청구","income":540000,"expense":0,"balance":816242},{"day":9,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":41000,"balance":775242},{"day":15,"category":"특별행사간식","summary":"특별새벽기도 간식","income":0,"expense":22750,"balance":752492},{"day":15,"category":"특별행사간식","summary":"특별새벽기도 간식","income":0,"expense":87840,"balance":664652},{"day":16,"category":"특별행사간식","summary":"특새 준비 식사","income":0,"expense":4200,"balance":660452},{"day":16,"category":"특별행사간식","summary":"특새 준비 식사","income":0,"expense":56600,"balance":603852},{"day":16,"category":"특별행사간식","summary":"특새 준비 식사","income":0,"expense":16500,"balance":587352},{"day":23,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":19700,"balance":567652},{"day":25,"category":"순모임","summary":"순모임 간식","income":0,"expense":49100,"balance":518552},{"day":28,"category":"생일자","summary":"생일자 선물","income":0,"expense":15490,"balance":503062},{"day":31,"category":"","summary":"특새 간식 지원비","income":87840,"expense":0,"balance":590902}]},{"month":11,"carry":590902,"income":1492000,"expense":2531650,"endBalance":-448748,"rows":[{"day":1,"category":"생일자","summary":"생일자 케익","income":0,"expense":104500,"balance":486402},{"day":1,"category":"임원모임","summary":"임원 식사","income":0,"expense":280500,"balance":205902},{"day":1,"category":"","summary":"생일자 케익 찬조","income":100000,"expense":0,"balance":305902},{"day":3,"category":"수험생격려","summary":"수험색 격려 선물","income":0,"expense":31250,"balance":274652},{"day":3,"category":"","summary":"청년부 예산 청구","income":502000,"expense":0,"balance":776652},{"day":13,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":17500,"balance":759152},{"day":13,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":22000,"balance":737152},{"day":15,"category":"야유회","summary":"야유회 회비","income":340000,"expense":0,"balance":1077152},{"day":15,"category":"","summary":"청년부 예산 청구","income":550000,"expense":0,"balance":1627152},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":32500,"balance":1594652},{"day":15,"category":"야유회","summary":"야유회 티켓비","income":0,"expense":357500,"balance":1237152},{"day":15,"category":"야유회","summary":"야유회 티켓비","income":0,"expense":357500,"balance":879652},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":45500,"balance":834152},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":15000,"balance":819152},{"day":15,"category":"야유회","summary":"야유회 식사","income":0,"expense":98100,"balance":721052},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":6000,"balance":715052},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":15700,"balance":699352},{"day":15,"category":"야유회","summary":"야유회 식사","income":0,"expense":142200,"balance":557152},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":43900,"balance":513252},{"day":15,"category":"야유회","summary":"야유회 간식","income":0,"expense":36000,"balance":477252},{"day":20,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":30700,"balance":446552},{"day":22,"category":"순모임","summary":"순모임 간식","income":0,"expense":31200,"balance":415352},{"day":27,"category":"마중물기도회","summary":"마중물 기도회 식사","income":0,"expense":64100,"balance":351252},{"day":30,"category":"여름수련회","summary":"여름수련회 대관료 예약금","income":0,"expense":800000,"balance":-448748}]},{"month":12,"carry":-448748,"income":0,"expense":0,"endBalance":-448748,"rows":[]}],"budgetItems":[{"name":"신입생 환영회","total":50000,"used":0,"requested":0,"claimable":50000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"순모임","total":975000,"used":563280,"requested":810000,"claimable":165000,"monthlyRequests":[0,0,243000,81000,0,162000,0,162000,0,162000,0,0]},{"name":"제자훈련","total":160000,"used":0,"requested":160000,"claimable":0,"monthlyRequests":[0,0,0,0,0,0,0,0,0,160000,0,0]},{"name":"순장모임","total":120000,"used":0,"requested":0,"claimable":120000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"임원모임","total":150000,"used":347300,"requested":150000,"claimable":0,"monthlyRequests":[0,0,0,0,0,0,0,0,150000,0,0,0]},{"name":"겨울수련회","total":2200000,"used":2963540,"requested":2200000,"claimable":0,"monthlyRequests":[0,2200000,0,0,0,0,0,0,0,0,0,0]},{"name":"여름수련회","total":2800000,"used":6049653,"requested":2730000,"claimable":70000,"monthlyRequests":[0,0,0,0,0,0,2730000,0,0,0,0,0]},{"name":"문화읽기","total":450000,"used":47430,"requested":150000,"claimable":300000,"monthlyRequests":[0,0,0,150000,0,0,0,0,0,0,0,0]},{"name":"야유회","total":750000,"used":2483365,"requested":750000,"claimable":0,"monthlyRequests":[0,0,0,0,0,350000,0,0,400000,0,0,0]},{"name":"수험생격려","total":200000,"used":31250,"requested":0,"claimable":200000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"새신자","total":100000,"used":0,"requested":0,"claimable":100000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"생일자","total":250000,"used":1223850,"requested":200000,"claimable":50000,"monthlyRequests":[0,0,60000,20000,0,40000,0,40000,0,40000,0,0]},{"name":"군복무자","total":60000,"used":38760,"requested":60000,"claimable":0,"monthlyRequests":[0,0,20000,0,0,0,0,40000,0,0,0,0]},{"name":"유학생","total":60000,"used":0,"requested":0,"claimable":60000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"송년의밤","total":500000,"used":0,"requested":0,"claimable":500000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"명절식사","total":140000,"used":0,"requested":140000,"claimable":0,"monthlyRequests":[0,0,0,0,0,0,0,0,0,140000,0,0]},{"name":"특별행사간식","total":400000,"used":187890,"requested":400000,"claimable":0,"monthlyRequests":[0,0,0,0,0,0,0,0,0,400000,0,0]},{"name":"마중물기도회","total":840000,"used":1021500,"requested":700000,"claimable":140000,"monthlyRequests":[0,0,210000,70000,0,0,0,280000,0,140000,0,0]},{"name":"토너먼트대회","total":750000,"used":96400,"requested":750000,"claimable":0,"monthlyRequests":[0,0,0,200000,0,0,0,0,0,0,550000,0]},{"name":"리더수련회","total":795000,"used":699000,"requested":795000,"claimable":0,"monthlyRequests":[0,795000,0,0,0,0,0,0,0,0,0,0]},{"name":"예비비","total":250000,"used":90000,"requested":0,"claimable":250000,"monthlyRequests":[0,0,0,0,0,0,0,0,0,0,0,0]}]}};
+    const SESSION_PW_KEY = "youth_ledger_session_pw";
+
+    function b64ToBytes(b64) {
+      const bin = atob(b64);
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+      return out;
+    }
+
+    function concatBytes(...arrs) {
+      const len = arrs.reduce((s, a) => s + a.length, 0);
+      const out = new Uint8Array(len);
+      let off = 0;
+      for (const a of arrs) { out.set(a, off); off += a.length; }
+      return out;
+    }
+
+    async function decryptPayload(payload, password) {
+      if (!window.crypto || !window.crypto.subtle) {
+        throw new Error("HTTPS 환경(GitHub Pages 등)에서 열어 주세요.");
+      }
+      const enc = new TextEncoder();
+      const salt = b64ToBytes(payload.salt);
+      const ct = b64ToBytes(payload.ct);
+      const tag = b64ToBytes(payload.tag);
+      const baseKey = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveBits"]);
+      const bits = await crypto.subtle.deriveBits(
+        { name: "PBKDF2", salt, iterations: payload.iter || 100000, hash: "SHA-256" },
+        baseKey, 512
+      );
+      const dk = new Uint8Array(bits);
+      const encKey = dk.slice(0, 32);
+      const macKeyBytes = dk.slice(32, 64);
+
+      const macKey = await crypto.subtle.importKey("raw", macKeyBytes, { name: "HMAC", hash: "SHA-256" }, false, ["verify"]);
+      const ok = await crypto.subtle.verify("HMAC", macKey, tag, concatBytes(salt, ct));
+      if (!ok) throw new Error("WRONG_PASSWORD");
+
+      const plain = new Uint8Array(ct.length);
+      const ctr = new Uint8Array(4);
+      const dv = new DataView(ctr.buffer);
+      let offset = 0, counter = 0;
+      while (offset < ct.length) {
+        dv.setUint32(0, counter, false);
+        const block = new Uint8Array(await crypto.subtle.digest("SHA-256", concatBytes(encKey, salt, ctr)));
+        const n = Math.min(32, ct.length - offset);
+        for (let i = 0; i < n; i++) plain[offset + i] = ct[offset + i] ^ block[i];
+        offset += n;
+        counter += 1;
+      }
+      return JSON.parse(new TextDecoder().decode(plain));
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function formatWon(n) {
+      const sign = n < 0 ? "-" : "";
+      return sign + Math.abs(Math.round(n)).toLocaleString("ko-KR") + "원";
+    }
+
+    const state = {
+      data: null,
+      activeTab: "ledger",
+      selectedMonth: 1,
+      search: "",
+      category: "",
+      chartInstance: null
+    };
+
+    const lockScreen = document.getElementById("lockScreen");
+    const appScreen = document.getElementById("appScreen");
+    const pwInput = document.getElementById("pwInput");
+    const pwError = document.getElementById("pwError");
+    const lockBtn = document.getElementById("lockBtn");
+
+    function openReport(data) {
+      state.data = data;
+      state.selectedMonth = data.defaultMonth || 1;
+      lockScreen.classList.add("hidden");
+      appScreen.classList.remove("hidden");
+      if (PAYLOAD.encrypted) lockBtn.classList.remove("hidden");
+      renderAll();
+    }
+
+    document.getElementById("unlockForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const pw = pwInput.value.trim();
+      if (!pw) return;
+      pwError.classList.add("hidden");
+      const btn = document.getElementById("unlockBtn");
+      btn.disabled = true;
+      btn.textContent = "확인하는 중…";
+      try {
+        const data = await decryptPayload(PAYLOAD, pw);
+        try { sessionStorage.setItem(SESSION_PW_KEY, pw); } catch (_) {}
+        pwInput.value = "";
+        openReport(data);
+      } catch (err) {
+        pwError.textContent = err.message === "WRONG_PASSWORD"
+          ? "비밀번호가 일치하지 않습니다."
+          : err.message;
+        pwError.classList.remove("hidden");
+        pwInput.focus();
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "보고서 열기";
+      }
+    });
+
+    lockBtn.addEventListener("click", () => {
+      try { sessionStorage.removeItem(SESSION_PW_KEY); } catch (_) {}
+      state.data = null;
+      appScreen.classList.add("hidden");
+      lockScreen.classList.remove("hidden");
+      pwInput.focus();
+    });
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.activeTab = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => {
+          const active = b.dataset.tab === state.activeTab;
+          b.classList.toggle("tab-btn-active", active);
+          b.classList.toggle("text-slate-500", !active);
+        });
+        document.getElementById("tab-ledger").classList.toggle("hidden", state.activeTab !== "ledger");
+        document.getElementById("tab-budget").classList.toggle("hidden", state.activeTab !== "budget");
+        document.getElementById("tab-claimable").classList.toggle("hidden", state.activeTab !== "claimable");
+        document.getElementById("tab-chart").classList.toggle("hidden", state.activeTab !== "chart");
+        if (state.activeTab === "chart") renderChart();
+      });
+    });
+
+    function renderMonthBar() {
+      const bar = document.getElementById("monthBar");
+      bar.innerHTML = "";
+      state.data.months.forEach(m => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const active = m.month === state.selectedMonth;
+        btn.className = active
+          ? "shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold bg-indigo-600 text-white shadow-sm transition"
+          : "shrink-0 px-3.5 py-1.5 rounded-full text-xs font-medium bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition";
+        btn.textContent = m.month + "월";
+        btn.addEventListener("click", () => {
+          state.selectedMonth = m.month;
+          renderMonthBar();
+          renderLedger();
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function populateCategoryFilter() {
+      const sel = document.getElementById("categorySelect");
+      const cats = new Set();
+      state.data.months.forEach(m => m.rows.forEach(r => { if (r.category) cats.add(r.category); }));
+      sel.innerHTML = '<option value="">전체 예산항목</option>';
+      Array.from(cats).forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        sel.appendChild(opt);
+      });
+    }
+
+    function renderLedger() {
+      const m = state.data.months[state.selectedMonth - 1];
+      document.getElementById("cardCarry").textContent = formatWon(m.carry);
+      document.getElementById("cardIncome").textContent = "+" + formatWon(m.income);
+      document.getElementById("cardExpense").textContent = "-" + formatWon(m.expense);
+      document.getElementById("cardBalance").textContent = formatWon(m.endBalance);
+
+      const kw = state.search.trim().toLowerCase();
+      const filtered = m.rows.filter(r => {
+        if (state.category && r.category !== state.category) return false;
+        if (kw && !(r.summary || "").toLowerCase().includes(kw) && !(r.category || "").toLowerCase().includes(kw)) return false;
+        return true;
+      });
+
+      const fIncome = filtered.reduce((s, r) => s + r.income, 0);
+      const fExpense = filtered.reduce((s, r) => s + r.expense, 0);
+      document.getElementById("filterSummary").textContent =
+        `${m.month}월 내역 ${filtered.length}건 · 수입 ${formatWon(fIncome)} · 지출 ${formatWon(fExpense)}`;
+      document.getElementById("resetFilterBtn").classList.toggle("hidden", !(kw || state.category));
+
+      const list = document.getElementById("entryList");
+      list.innerHTML = "";
+      if (filtered.length === 0) {
+        list.innerHTML = '<div class="bg-white rounded-xl p-8 text-center border border-slate-200/80 text-sm text-slate-400">내역이 없습니다.</div>';
+        return;
+      }
+
+      filtered.forEach(r => {
+        const hasInc = r.income > 0;
+        const hasExp = r.expense > 0;
+        const isOnlyInc = hasInc && !hasExp;
+        const dayText = r.day ? `${m.month}/${String(r.day).padStart(2, "0")}` : `${m.month}월`;
+        let amountHtml = "";
+        if (hasInc && hasExp) {
+          amountHtml = `
+            <div class="text-xs sm:text-sm font-bold text-emerald-600">+${formatWon(r.income)}</div>
+            <div class="text-xs sm:text-sm font-bold text-rose-600">-${formatWon(r.expense)}</div>
+          `;
+        } else if (hasInc) {
+          amountHtml = `<div class="text-sm sm:text-base font-bold text-emerald-600">+${formatWon(r.income)}</div>`;
+        } else if (hasExp) {
+          amountHtml = `<div class="text-sm sm:text-base font-bold text-rose-600">-${formatWon(r.expense)}</div>`;
+        } else {
+          amountHtml = `<div class="text-sm sm:text-base font-bold text-slate-400">0원</div>`;
+        }
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-xl p-3.5 border border-slate-200/80 shadow-sm flex items-center justify-between gap-3";
+        card.innerHTML = `
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center gap-2 mb-1">
+              <span class="text-xs font-semibold text-slate-400 tabular-nums">${escapeHtml(dayText)}</span>
+              ${r.category ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold ${isOnlyInc ? "bg-emerald-50 text-emerald-700" : "bg-slate-100 text-slate-600"}">${escapeHtml(r.category)}</span>` : ""}
+            </div>
+            <div class="text-sm font-semibold text-slate-800 truncate">${escapeHtml(r.summary || "(적요 없음)")}</div>
+          </div>
+          <div class="text-right shrink-0 tabular-nums">
+            ${amountHtml}
+            <div class="text-[11px] text-slate-400 mt-0.5">잔액 ${formatWon(r.balance)}</div>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderLedger();
+    });
+    document.getElementById("categorySelect").addEventListener("change", (e) => {
+      state.category = e.target.value;
+      renderLedger();
+    });
+    document.getElementById("resetFilterBtn").addEventListener("click", () => {
+      state.search = "";
+      state.category = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("categorySelect").value = "";
+      renderLedger();
+    });
+
+    function renderBudget() {
+      let totalBudget = 0, totalUsed = 0;
+      const list = document.getElementById("budgetList");
+      list.innerHTML = "";
+      if (!state.data.budgetItems || state.data.budgetItems.length === 0) {
+        list.innerHTML = '<div class="bg-white rounded-xl p-8 text-center border border-slate-200/80 text-sm text-slate-400">등록된 예산항목이 없습니다.</div>';
+      }
+      (state.data.budgetItems || []).forEach(item => {
+        const used = item.used || 0;
+        const remain = item.total - used;
+        const pct = item.total > 0 ? Math.round((used / item.total) * 100) : 0;
+        totalBudget += item.total;
+        totalUsed += used;
+        const barColor = pct > 100 ? "bg-rose-500" : pct >= 90 ? "bg-amber-500" : "bg-indigo-600";
+        const badge = pct > 100
+          ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-600">초과</span>'
+          : pct >= 90 ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700">주의</span>' : "";
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm";
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-bold text-slate-800">${escapeHtml(item.name)}</span>${badge}
+            </div>
+            <span class="text-xs font-bold tabular-nums ${pct > 100 ? "text-rose-600" : "text-slate-700"}">${pct}%</span>
+          </div>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+            <div class="h-full ${barColor} rounded-full" style="width: ${Math.min(pct, 100)}%"></div>
+          </div>
+          <div class="flex items-center justify-between text-xs mt-2 tabular-nums">
+            <span class="text-slate-500">사용 ${formatWon(used)} / 총 ${formatWon(item.total)}</span>
+            <span class="font-semibold ${remain < 0 ? "text-rose-600" : "text-emerald-600"}">
+              ${remain < 0 ? "초과 " + formatWon(Math.abs(remain)) : "잔여 " + formatWon(remain)}
+            </span>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+      const totalPct = totalBudget > 0 ? Math.round((totalUsed / totalBudget) * 100) : 0;
+      document.getElementById("budgetTotalRatio").textContent = totalPct + "%";
+      document.getElementById("budgetTotalRemain").textContent = formatWon(totalBudget - totalUsed);
+      document.getElementById("budgetTotalBar").style.width = Math.min(totalPct, 100) + "%";
+      document.getElementById("budgetTotalUsed").textContent = "사용 " + formatWon(totalUsed);
+      document.getElementById("budgetTotalAll").textContent = "총예산 " + formatWon(totalBudget);
+    }
+
+    function renderClaimable() {
+      let totalBudget = 0, totalRequested = 0;
+      const list = document.getElementById("claimableList");
+      list.innerHTML = "";
+      const items = state.data.budgetItems || [];
+      if (items.length === 0) {
+        list.innerHTML = '<div class="bg-white rounded-xl p-8 text-center border border-slate-200/80 text-sm text-slate-400">등록된 예산항목이 없습니다.</div>';
+      }
+      items.forEach(item => {
+        const total = Number(item.total || 0);
+        const requested = Number(item.requested || 0);
+        const claimable = typeof item.claimable === "number" ? item.claimable : (total - requested);
+        const pct = total > 0 ? Math.round((requested / total) * 100) : 0;
+        totalBudget += total;
+        totalRequested += requested;
+
+        const barColor = pct > 100 ? "bg-rose-500" : pct >= 90 ? "bg-amber-500" : "bg-emerald-500";
+        const badge = claimable < 0
+          ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-600">초과 청구</span>'
+          : (claimable === 0 && total > 0)
+            ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600">청구 완료</span>'
+            : '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">청구 가능</span>';
+
+        const monthly = Array.isArray(item.monthlyRequests) ? item.monthlyRequests : [];
+        const chips = monthly
+          .map((amt, idx) => amt > 0
+            ? `<span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-50 text-slate-600 border border-slate-200/80 tabular-nums">${idx + 1}월 ${formatWon(amt)}</span>`
+            : "")
+          .filter(Boolean)
+          .join("");
+        const monthlyHtml = chips
+          ? `<div class="flex flex-wrap gap-1.5 mt-2.5 pt-2.5 border-t border-slate-100">${chips}</div>`
+          : "";
+
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm";
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="text-sm font-bold text-slate-800 truncate">${escapeHtml(item.name)}</span>${badge}
+            </div>
+            <span class="text-xs font-bold tabular-nums shrink-0 ${pct > 100 ? "text-rose-600" : "text-slate-700"}">${pct}%</span>
+          </div>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+            <div class="h-full ${barColor} rounded-full" style="width: ${Math.min(pct, 100)}%"></div>
+          </div>
+          <div class="flex items-center justify-between text-xs mt-2 tabular-nums">
+            <span class="text-slate-500">누적 청구 ${formatWon(requested)} / 총 ${formatWon(total)}</span>
+            <span class="font-semibold ${claimable < 0 ? "text-rose-600" : claimable === 0 ? "text-slate-500" : "text-indigo-600"}">
+              ${claimable < 0 ? "초과 " + formatWon(Math.abs(claimable)) : "청구 가능 " + formatWon(claimable)}
+            </span>
+          </div>
+          ${monthlyHtml}
+        `;
+        list.appendChild(card);
+      });
+
+      const totalAvail = totalBudget - totalRequested;
+      const totalPct = totalBudget > 0 ? Math.round((totalRequested / totalBudget) * 100) : 0;
+      const availEl = document.getElementById("claimableTotalAvail");
+      availEl.textContent = formatWon(totalAvail);
+      availEl.className = "text-2xl font-bold mt-0.5 tabular-nums " + (
+        totalAvail < 0 ? "text-rose-600" : totalAvail === 0 ? "text-slate-500" : "text-indigo-600"
+      );
+      document.getElementById("claimableTotalRatio").textContent = totalPct + "%";
+      const barEl = document.getElementById("claimableTotalBar");
+      barEl.style.width = Math.min(totalPct, 100) + "%";
+      barEl.className = "h-full rounded-full transition-all duration-300 " + (
+        totalPct > 100 ? "bg-rose-500" : totalPct >= 90 ? "bg-amber-500" : "bg-emerald-500"
+      );
+      document.getElementById("claimableTotalRequested").textContent = "누적 청구 " + formatWon(totalRequested);
+      document.getElementById("claimableTotalAll").textContent = "총예산 " + formatWon(totalBudget);
+    }
+
+    function renderChart() {
+      const tbody = document.getElementById("monthlyTableBody");
+      tbody.innerHTML = state.data.months.map(m => `
+        <tr>
+          <td class="py-2 text-left font-medium text-slate-700">${m.month}월</td>
+          <td class="py-2 text-emerald-600">+${formatWon(m.income)}</td>
+          <td class="py-2 text-rose-600">-${formatWon(m.expense)}</td>
+          <td class="py-2 font-semibold text-slate-900">${formatWon(m.endBalance)}</td>
+        </tr>
+      `).join("");
+
+      const ctx = document.getElementById("trendChart").getContext("2d");
+      if (state.chartInstance) state.chartInstance.destroy();
+      state.chartInstance = new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels: state.data.months.map(m => m.month + "월"),
+          datasets: [
+            { label: "수입", data: state.data.months.map(m => m.income), backgroundColor: "rgba(16, 185, 129, 0.75)", borderRadius: 4, order: 2 },
+            { label: "지출", data: state.data.months.map(m => m.expense), backgroundColor: "rgba(244, 63, 94, 0.75)", borderRadius: 4, order: 2 },
+            { label: "월말 잔액", type: "line", data: state.data.months.map(m => m.endBalance), borderColor: "#4f46e5", backgroundColor: "#4f46e5", borderWidth: 2, tension: 0.25, pointRadius: 3, order: 1 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "bottom", labels: { boxWidth: 12, font: { size: 11 } } },
+            tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ${formatWon(c.parsed.y)}` } }
+          },
+          scales: {
+            y: { ticks: { font: { size: 11 }, callback: (v) => (v / 10000) + "만" }, grid: { color: "rgba(148, 163, 184, 0.15)" } },
+            x: { ticks: { font: { size: 11 } }, grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    function renderAll() {
+      renderMonthBar();
+      populateCategoryFilter();
+      renderLedger();
+      renderBudget();
+      renderClaimable();
+    }
+
+    function normalizeYears(list) {
+      const byYear = new Map();
+      (Array.isArray(list) ? list : []).forEach(item => {
+        if (!item || typeof item !== "object") return;
+        const y = Number(item.year);
+        if (!Number.isFinite(y)) return;
+        byYear.set(y, { year: y, file: String(item.file || (y + ".html")), title: String(item.title || "") });
+      });
+      if (!byYear.has(CURRENT_YEAR)) {
+        byYear.set(CURRENT_YEAR, { year: CURRENT_YEAR, file: CURRENT_YEAR + ".html", title: "" });
+      }
+      return Array.from(byYear.values()).sort((a, b) => b.year - a.year);
+    }
+
+    function renderYearSelectors(yearsList) {
+      const items = normalizeYears(yearsList);
+      const selects = [document.getElementById("yearSelect"), document.getElementById("lockYearSelect")];
+      selects.forEach(sel => {
+        if (!sel) return;
+        sel.innerHTML = "";
+        items.forEach(item => {
+          const opt = document.createElement("option");
+          opt.value = item.file;
+          opt.textContent = item.year + "년";
+          if (item.year === CURRENT_YEAR) opt.selected = true;
+          sel.appendChild(opt);
+        });
+        sel.onchange = () => {
+          const target = sel.value;
+          if (!target || target === (CURRENT_YEAR + ".html")) return;
+          window.location.href = "./" + encodeURIComponent(target);
+        };
+      });
+      const lockWrap = document.getElementById("lockYearWrap");
+      if (lockWrap) lockWrap.classList.toggle("hidden", items.length <= 1);
+    }
+
+    async function loadYearsManifest() {
+      renderYearSelectors(INITIAL_YEARS);
+      try {
+        const res = await fetch("./years.json?t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) return;
+        const manifest = await res.json();
+        if (manifest && Array.isArray(manifest.years) && manifest.years.length > 0) {
+          renderYearSelectors(manifest.years);
+        }
+      } catch (_) {}
+    }
+
+    async function boot() {
+      loadYearsManifest();
+      if (PAYLOAD.encrypted) {
+        let savedPw = "";
+        try { savedPw = sessionStorage.getItem(SESSION_PW_KEY) || ""; } catch (_) {}
+        if (savedPw) {
+          try {
+            const data = await decryptPayload(PAYLOAD, savedPw);
+            openReport(data);
+            return;
+          } catch (_) {
+            try { sessionStorage.removeItem(SESSION_PW_KEY); } catch (_) {}
+          }
+        }
+        lockScreen.classList.remove("hidden");
+        pwInput.focus();
+      } else {
+        openReport(PAYLOAD.data);
+      }
+    }
+
+    boot();
+  </script>
+</body>
+</html>
