@@ -1,0 +1,5468 @@
+{
+ "schema_version": 2,
+ "year": 2026,
+ "title": "청년부 회계 장부",
+ "opening_balance": 0,
+ "columns": [],
+ "hidden_base": [],
+ "widths": {},
+ "budget_items": [
+  {
+   "name": "신입생 환영회",
+   "total": 50000,
+   "requests": {},
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "순모임",
+   "total": 975000,
+   "requests": {
+    "3": 243000,
+    "4": 81000,
+    "6": 162000,
+    "8": 162000,
+    "10": 162000
+   },
+   "request_notes": {
+    "3": "1, 2, 3월",
+    "11": "[81000",
+    "12": "[84000"
+   },
+   "note": "1달에 81000"
+  },
+  {
+   "name": "제자훈련",
+   "total": 160000,
+   "requests": {
+    "10": 160000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "순장모임",
+   "total": 120000,
+   "requests": {},
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "임원모임",
+   "total": 150000,
+   "requests": {
+    "9": 150000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "겨울수련회",
+   "total": 2200000,
+   "requests": {
+    "2": 2200000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "여름수련회",
+   "total": 2800000,
+   "requests": {
+    "7": 2730000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "문화읽기",
+   "total": 450000,
+   "requests": {
+    "4": 150000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "야유회",
+   "total": 750000,
+   "requests": {
+    "6": 350000,
+    "9": 400000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "수험생격려",
+   "total": 200000,
+   "requests": {},
+   "request_notes": {
+    "11": "[200000"
+   },
+   "note": ""
+  },
+  {
+   "name": "새신자",
+   "total": 100000,
+   "requests": {},
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "생일자",
+   "total": 250000,
+   "requests": {
+    "3": 60000,
+    "4": 20000,
+    "6": 40000,
+    "8": 40000,
+    "10": 40000
+   },
+   "request_notes": {
+    "3": "1, 2, 3월",
+    "11": "[50000"
+   },
+   "note": "1달에 20000"
+  },
+  {
+   "name": "군복무자",
+   "total": 60000,
+   "requests": {
+    "3": 20000,
+    "8": 40000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "유학생",
+   "total": 60000,
+   "requests": {},
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "송년의밤",
+   "total": 500000,
+   "requests": {},
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "명절식사",
+   "total": 140000,
+   "requests": {
+    "10": 140000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "특별행사간식",
+   "total": 400000,
+   "requests": {
+    "10": 400000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "마중물기도회",
+   "total": 840000,
+   "requests": {
+    "3": 210000,
+    "4": 70000,
+    "8": 280000,
+    "10": 140000
+   },
+   "request_notes": {
+    "3": "1,2,3월",
+    "11": "[140000"
+   },
+   "note": "1달에 70000"
+  },
+  {
+   "name": "토너먼트대회",
+   "total": 750000,
+   "requests": {
+    "4": 200000,
+    "11": 550000
+   },
+   "request_notes": {
+    "11": "야유회로?"
+   },
+   "note": ""
+  },
+  {
+   "name": "리더수련회",
+   "total": 795000,
+   "requests": {
+    "2": 795000
+   },
+   "request_notes": {},
+   "note": ""
+  },
+  {
+   "name": "예비비",
+   "total": 250000,
+   "requests": {},
+   "request_notes": {},
+   "note": ""
+  }
+ ],
+ "entries": [
+  {
+   "id": 1,
+   "month": 1,
+   "day": 3,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 18020,
+   "memo": "쿠팡 (카프리썬 20개, 나무젓가락)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 2,
+   "month": 1,
+   "day": 9,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 56100,
+   "memo": "피자스쿨 (8명 - 피자3판)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 3,
+   "month": 1,
+   "day": 16,
+   "category": "리더수련회",
+   "summary": "리더수련회 현수막",
+   "income": 0,
+   "expense": 16500,
+   "memo": "미리디",
+   "payer": "전도사님",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 4,
+   "month": 1,
+   "day": 23,
+   "category": "리더수련회",
+   "summary": "리더수련회 1일차 저녁식사",
+   "income": 0,
+   "expense": 98000,
+   "memo": "담솥 (7명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 5,
+   "month": 1,
+   "day": 23,
+   "category": "리더수련회",
+   "summary": "리더수련회 간식",
+   "income": 0,
+   "expense": 18500,
+   "memo": "휴게소 (호두과자, 음료)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 6,
+   "month": 1,
+   "day": 23,
+   "category": "리더수련회",
+   "summary": "리더수련회 간식",
+   "income": 0,
+   "expense": 5000,
+   "memo": "휴게소 (호두과자)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 7,
+   "month": 1,
+   "day": 24,
+   "category": "리더수련회",
+   "summary": "리더수련회 2일차 아침식사",
+   "income": 0,
+   "expense": 70000,
+   "memo": "양평화양리피순대",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 8,
+   "month": 1,
+   "day": 24,
+   "category": "리더수련회",
+   "summary": "리더수련회 2일차 점심식사",
+   "income": 0,
+   "expense": 76000,
+   "memo": "한옥숯불갈비",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 9,
+   "month": 1,
+   "day": 24,
+   "category": "리더수련회",
+   "summary": "리더수련회 숙박비",
+   "income": 0,
+   "expense": 385000,
+   "memo": "kobaco 연수원",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 10,
+   "month": 1,
+   "day": 25,
+   "category": "리더수련회",
+   "summary": "리더수련회 주유비",
+   "income": 0,
+   "expense": 30000,
+   "memo": "하남풀페이주유소",
+   "payer": "성철",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 11,
+   "month": 1,
+   "day": 25,
+   "category": "",
+   "summary": "생일자 케익 참조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 12,
+   "month": 1,
+   "day": 30,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 43100,
+   "memo": "이풀리 (5명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 13,
+   "month": 1,
+   "day": 30,
+   "category": "생일자",
+   "summary": "2월 생일자 선물",
+   "income": 0,
+   "expense": 48260,
+   "memo": "쿠팡 (수면양말, 기모장갑, 쇼핑백)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 14,
+   "month": 2,
+   "day": 1,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 103300,
+   "memo": "파리바게뜨 (케익3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 15,
+   "month": 2,
+   "day": 6,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 36400,
+   "memo": "봉구스밥버거 (6명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 16,
+   "month": 2,
+   "day": 9,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 단체티 배송비",
+   "income": 0,
+   "expense": 25000,
+   "memo": "우리티 (설배송 지연 - 퀵배송비)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 17,
+   "month": 2,
+   "day": 9,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 현수막",
+   "income": 0,
+   "expense": 17730,
+   "memo": "미리디",
+   "payer": "전도사님",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 18,
+   "month": 2,
+   "day": 9,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 단체티 추가 구매",
+   "income": 0,
+   "expense": 118400,
+   "memo": "우리티",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 19,
+   "month": 2,
+   "day": 10,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 2995000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 20,
+   "month": 2,
+   "day": 11,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 레크레이션 사은품",
+   "income": 0,
+   "expense": 40000,
+   "memo": "배달의민족 1만원 상품권 4개",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 21,
+   "month": 2,
+   "day": 11,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 레크레이션 물품",
+   "income": 0,
+   "expense": 123040,
+   "memo": "쿠팡(스케치북, 나무꼬치, 일회용컵)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 22,
+   "month": 2,
+   "day": 11,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 음식재료",
+   "income": 0,
+   "expense": 808510,
+   "memo": "코스트코",
+   "payer": "부장님",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 23,
+   "month": 2,
+   "day": 11,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 여행자 보험",
+   "income": 0,
+   "expense": 123370,
+   "memo": "KB보험",
+   "payer": "전도사님",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 24,
+   "month": 2,
+   "day": 12,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 음식 재료",
+   "income": 0,
+   "expense": 94580,
+   "memo": "쿠팡 (두부, 핫도그빵, 치즈, 어묵)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 25,
+   "month": 2,
+   "day": 12,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 물품",
+   "income": 0,
+   "expense": 7800,
+   "memo": "이마트24 (부탄가스)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 26,
+   "month": 2,
+   "day": 12,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 음식",
+   "income": 0,
+   "expense": 21120,
+   "memo": "더제이마트 (탄산음료)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 27,
+   "month": 2,
+   "day": 13,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 음식 재료",
+   "income": 0,
+   "expense": 36760,
+   "memo": "하나로마트 (김치, 참기름)",
+   "payer": "성찬",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 28,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 회비",
+   "income": 720000,
+   "expense": 0,
+   "memo": "24명",
+   "payer": "",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 29,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 점심 식사",
+   "income": 0,
+   "expense": 512000,
+   "memo": "춘천정통닭갈비",
+   "payer": "교회",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 30,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 야외 활동비",
+   "income": 0,
+   "expense": 77000,
+   "memo": "라온숨 (1조 - 커피, 디저트)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 31,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 야외 활동비",
+   "income": 0,
+   "expense": 60000,
+   "memo": "라온숨 (2조 - 커피, 디저트)",
+   "payer": "성철",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 32,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 야외 활동비",
+   "income": 0,
+   "expense": 57500,
+   "memo": "라온숨 (3조 - 커피, 디저트)",
+   "payer": "나형",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 33,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 야외 활동비",
+   "income": 0,
+   "expense": 59000,
+   "memo": "라온숨 (4조 - 커피, 디저트)",
+   "payer": "예은",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 34,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 야외 활동비",
+   "income": 0,
+   "expense": 59500,
+   "memo": "라온숨 (5조 - 커피, 디저트)",
+   "payer": "가영",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 35,
+   "month": 2,
+   "day": 14,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 시설 사용료",
+   "income": 0,
+   "expense": 100000,
+   "memo": "캠프데이빗 (바비큐, 캠프파이어)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 36,
+   "month": 2,
+   "day": 15,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 주유비",
+   "income": 0,
+   "expense": 50000,
+   "memo": "하남풀페이 주유소",
+   "payer": "성철",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 37,
+   "month": 2,
+   "day": 17,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 주유비",
+   "income": 0,
+   "expense": 50000,
+   "memo": "태리 주유소",
+   "payer": "성찬",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 38,
+   "month": 2,
+   "day": 19,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 택배비",
+   "income": 0,
+   "expense": 5900,
+   "memo": "GS25택배 (후라이팬)",
+   "payer": "교회",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 39,
+   "month": 2,
+   "day": 20,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 사은품 봉투",
+   "income": 0,
+   "expense": 6930,
+   "memo": "쿠팡 (편지 봉투)",
+   "payer": "전도사님",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 40,
+   "month": 2,
+   "day": 22,
+   "category": "",
+   "summary": "겨울수련회 찬조",
+   "income": 300000,
+   "expense": 0,
+   "memo": "겨울수련회 찬조 (유경화 권사님)",
+   "payer": "",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 41,
+   "month": 2,
+   "day": 22,
+   "category": "",
+   "summary": "생일자 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "생일자 케익 찬조 (유경화 권사님)",
+   "payer": "",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 42,
+   "month": 2,
+   "day": 22,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 레크레이션 사은품",
+   "income": 0,
+   "expense": 20000,
+   "memo": "배달의민족 1만원 상품권 2개",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 43,
+   "month": 2,
+   "day": 23,
+   "category": "겨울수련회",
+   "summary": "겨울수련회 버스 대절비",
+   "income": 0,
+   "expense": 300000,
+   "memo": "",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 44,
+   "month": 2,
+   "day": 23,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 26000,
+   "memo": "쿠팡 (모나미 각인펜 2개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 45,
+   "month": 2,
+   "day": 27,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 34800,
+   "memo": "푸짐한밥상도시락 (도시락 3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 46,
+   "month": 3,
+   "day": 1,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 105900,
+   "memo": "파리바게뜨 (케익 3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 47,
+   "month": 3,
+   "day": 2,
+   "category": "군복무자",
+   "summary": "군입대자 선물",
+   "income": 0,
+   "expense": 16360,
+   "memo": "올리브영 (선크림 - 희원)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 48,
+   "month": 3,
+   "day": 11,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 303000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 49,
+   "month": 3,
+   "day": 13,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 79800,
+   "memo": "봉구스밥버거 (10명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 50,
+   "month": 3,
+   "day": 15,
+   "category": "토너먼트대회",
+   "summary": "토너먼트대회 물품",
+   "income": 0,
+   "expense": 36400,
+   "memo": "쿠팡 (볼링x2, 의자x2)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 51,
+   "month": 3,
+   "day": 17,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 230000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 52,
+   "month": 3,
+   "day": 18,
+   "category": "",
+   "summary": "겨울수련회 버스 대절비 지원",
+   "income": 300000,
+   "expense": 0,
+   "memo": "교육위원회",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 53,
+   "month": 3,
+   "day": 21,
+   "category": "",
+   "summary": "예금 이자",
+   "income": 241,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 54,
+   "month": 3,
+   "day": 22,
+   "category": "토너먼트대회",
+   "summary": "토너먼트대회 우승 상금",
+   "income": 0,
+   "expense": 60000,
+   "memo": "마라로 (4명 - 인당 1.5만원 지원)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 55,
+   "month": 3,
+   "day": 27,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 85000,
+   "memo": "청담김밥 (9명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 56,
+   "month": 4,
+   "day": 2,
+   "category": "문화읽기",
+   "summary": "동현 시네마 간식",
+   "income": 0,
+   "expense": 47430,
+   "memo": "쿠팡 (콜라, 팝콘)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 57,
+   "month": 4,
+   "day": 10,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 55200,
+   "memo": "맘스터치 (6개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 58,
+   "month": 4,
+   "day": 16,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 521000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 59,
+   "month": 4,
+   "day": 19,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 30100,
+   "memo": "이마트24 (아이스크림)",
+   "payer": "전도사님",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 60,
+   "month": 4,
+   "day": 24,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 66200,
+   "memo": "봉구스밥버거 (9명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 61,
+   "month": 4,
+   "day": 26,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 9260,
+   "memo": "더 제이마트 (음료수) - 3순",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 62,
+   "month": 4,
+   "day": 26,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 54500,
+   "memo": "BBQ (치킨 2) - 3순",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 63,
+   "month": 4,
+   "day": 30,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 13980,
+   "memo": "쿠팡 (양산)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 64,
+   "month": 5,
+   "day": 2,
+   "category": "",
+   "summary": "생일자 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "생일자 케익 찬조 (유경화 권사님)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 65,
+   "month": 5,
+   "day": 2,
+   "category": "야유회",
+   "summary": "야유회 점심 식사",
+   "income": 0,
+   "expense": 85000,
+   "memo": "BBQ (치킨 2개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 66,
+   "month": 5,
+   "day": 2,
+   "category": "야유회",
+   "summary": "야유회 점심 식사",
+   "income": 0,
+   "expense": 63600,
+   "memo": "노모어피자 (피자 2판)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 67,
+   "month": 5,
+   "day": 2,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 25300,
+   "memo": "CU (과자)",
+   "payer": "교회",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 68,
+   "month": 5,
+   "day": 2,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 42000,
+   "memo": "CU (한강라면)",
+   "payer": "교회",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 69,
+   "month": 5,
+   "day": 2,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 5700,
+   "memo": "CU (생수)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 70,
+   "month": 5,
+   "day": 3,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 102300,
+   "memo": "파리바게트 (케익 3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 71,
+   "month": 5,
+   "day": 8,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 31500,
+   "memo": "맘스터치 (4개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 72,
+   "month": 5,
+   "day": 11,
+   "category": "여름수련회",
+   "summary": "여름수련회 단체티",
+   "income": 0,
+   "expense": 268800,
+   "memo": "티모리 (단체티 35장)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 73,
+   "month": 5,
+   "day": 11,
+   "category": "예비비",
+   "summary": "동현가족찬양대회 소품",
+   "income": 0,
+   "expense": 90000,
+   "memo": "쿠팡 (헤어두건 30개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 74,
+   "month": 5,
+   "day": 22,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 51000,
+   "memo": "왓더버거 (5개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 75,
+   "month": 5,
+   "day": 24,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 56200,
+   "memo": "설빙 (빙수 4개) - 1,3순",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 76,
+   "month": 5,
+   "day": 24,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 27900,
+   "memo": "설빙 (빙수 2개) - 2순",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 77,
+   "month": 5,
+   "day": 31,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 28000,
+   "memo": "카페 솔로나 (커피",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 78,
+   "month": 5,
+   "day": 31,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 11500,
+   "memo": "카페 솔로나 (커피",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 79,
+   "month": 5,
+   "day": 31,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 6700,
+   "memo": "파리바게뜨 (샌드위치)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 80,
+   "month": 6,
+   "day": 2,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 26400,
+   "memo": "쿠팡 (휴대용 선풍기 2개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 81,
+   "month": 6,
+   "day": 3,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 19800,
+   "memo": "쿠팡 (휴대용 선풍기, 쇼핑백)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 82,
+   "month": 6,
+   "day": 4,
+   "category": "여름수련회",
+   "summary": "여름수련회 답사 식사",
+   "income": 0,
+   "expense": 59000,
+   "memo": "양지두부촌 (5명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 83,
+   "month": 6,
+   "day": 7,
+   "category": "",
+   "summary": "생일자 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 84,
+   "month": 6,
+   "day": 7,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 91300,
+   "memo": "파리바게트 (케익 3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 85,
+   "month": 6,
+   "day": 12,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 54300,
+   "memo": "맥도날드 (6명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 86,
+   "month": 6,
+   "day": 14,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 32600,
+   "memo": "파리바게트 (음료, 빵) 1순",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 87,
+   "month": 6,
+   "day": 20,
+   "category": "",
+   "summary": "예금 이자",
+   "income": 215,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 88,
+   "month": 6,
+   "day": 21,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 55900,
+   "memo": "두낫디스터브베이커리 (음료, 빵) 3순",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 89,
+   "month": 6,
+   "day": 26,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 36500,
+   "memo": "미아리우동집 (5명 김밥)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 90,
+   "month": 6,
+   "day": 26,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 3300,
+   "memo": "이마트24 (컵라면)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 91,
+   "month": 7,
+   "day": 1,
+   "category": "생일자",
+   "summary": "생일자 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 92,
+   "month": 7,
+   "day": 4,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 16920,
+   "memo": "쿠팡 (손선풍기)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 93,
+   "month": 7,
+   "day": 5,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 100300,
+   "memo": "파리바게뜨",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 94,
+   "month": 7,
+   "day": 5,
+   "category": "여름수련회",
+   "summary": "여름수련회 홍보물",
+   "income": 0,
+   "expense": 2500,
+   "memo": "피피피 (홍보물 인쇄)",
+   "payer": "전도사님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 95,
+   "month": 7,
+   "day": 5,
+   "category": "여름수련회",
+   "summary": "여름수련회 물품",
+   "income": 0,
+   "expense": 124990,
+   "memo": "쿠팡 (이불 압축팩, 제습제)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 96,
+   "month": 7,
+   "day": 7,
+   "category": "여름수련회",
+   "summary": "여름수련회 티셔츠",
+   "income": 0,
+   "expense": 72000,
+   "memo": "티모리",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 97,
+   "month": 7,
+   "day": 7,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 552000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 98,
+   "month": 7,
+   "day": 8,
+   "category": "여름수련회",
+   "summary": "여름수련회 현수막",
+   "income": 0,
+   "expense": 56323,
+   "memo": "미리디 (현수막)",
+   "payer": "전도사님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 99,
+   "month": 7,
+   "day": 10,
+   "category": "마중물기도회",
+   "summary": "마중물기도회 식사",
+   "income": 0,
+   "expense": 40000,
+   "memo": "한솥도시락",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 100,
+   "month": 7,
+   "day": 10,
+   "category": "여름수련회",
+   "summary": "여름수련회 물품",
+   "income": 0,
+   "expense": 11150,
+   "memo": "쿠팡 (몬스터겔 테이프)",
+   "payer": "전도사님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 101,
+   "month": 7,
+   "day": 10,
+   "category": "여름수련회",
+   "summary": "여름수련회 물품",
+   "income": 0,
+   "expense": 16700,
+   "memo": "쿠팡 (부탄가스)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 102,
+   "month": 7,
+   "day": 11,
+   "category": "여름수련회",
+   "summary": "여름수련회 답사 유류비",
+   "income": 0,
+   "expense": 30000,
+   "memo": "가평 주유소",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 103,
+   "month": 7,
+   "day": 11,
+   "category": "여름수련회",
+   "summary": "여름수련회 답사 식사",
+   "income": 0,
+   "expense": 73400,
+   "memo": "가평 휴게소",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 104,
+   "month": 7,
+   "day": 12,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 178760,
+   "memo": "쿠팡 (시리얼, 생수, 짜파게티 등)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 105,
+   "month": 7,
+   "day": 12,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 21000,
+   "memo": "엽기 떡볶이",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 106,
+   "month": 7,
+   "day": 12,
+   "category": "여름수련회",
+   "summary": "여름수련회 레크레이션",
+   "income": 0,
+   "expense": 6000,
+   "memo": "다이소 (모자)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 107,
+   "month": 7,
+   "day": 13,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 65500,
+   "memo": "쿠팡 (콜라, 사이다, 페브리즈)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 108,
+   "month": 7,
+   "day": 13,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 40300,
+   "memo": "쿠팡 (과자, 컵라면)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 109,
+   "month": 7,
+   "day": 14,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 960000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 110,
+   "month": 7,
+   "day": 15,
+   "category": "",
+   "summary": "여름수련회 회비",
+   "income": 800000,
+   "expense": 0,
+   "memo": "여름수련회 회비",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 111,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 여행자보험",
+   "income": 0,
+   "expense": 69700,
+   "memo": "KB보험",
+   "payer": "전도사님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 112,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 754710,
+   "memo": "코스트코 (식료품)",
+   "payer": "부장님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 113,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 28970,
+   "memo": "코스트코 (식료품)",
+   "payer": "부장님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 114,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 75950,
+   "memo": "코스트코 (식료품)",
+   "payer": "부장님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 115,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 33840,
+   "memo": "롯데마트",
+   "payer": "부장님 X",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 116,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 31530,
+   "memo": "쿠팡 (얼음, 허브솔트)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 117,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 17400,
+   "memo": "쿠팡 (쌈장, 머스타드, 케찹 등)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 118,
+   "month": 7,
+   "day": 15,
+   "category": "여름수련회",
+   "summary": "여름수련회 식료품",
+   "income": 0,
+   "expense": 102930,
+   "memo": "쿠팡 (복숭아, 김치, 양파 등)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 119,
+   "month": 7,
+   "day": 16,
+   "category": "여름수련회",
+   "summary": "여름수련회 1일차 식사",
+   "income": 0,
+   "expense": 245000,
+   "memo": "봉화막국수",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 120,
+   "month": 7,
+   "day": 17,
+   "category": "여름수련회",
+   "summary": "여름수련회 2일차 간식",
+   "income": 0,
+   "expense": 107000,
+   "memo": "피콕빌리지 (음료)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 121,
+   "month": 7,
+   "day": 17,
+   "category": "여름수련회",
+   "summary": "여름수련회 2일차 간식",
+   "income": 0,
+   "expense": 10000,
+   "memo": "피콕빌리지 (음료)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 122,
+   "month": 7,
+   "day": 17,
+   "category": "여름수련회",
+   "summary": "여름수련회 2일차 간식",
+   "income": 0,
+   "expense": 16000,
+   "memo": "피콕빌리지 (음료)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 123,
+   "month": 7,
+   "day": 18,
+   "category": "여름수련회",
+   "summary": "여름수련회 3일차 간식",
+   "income": 0,
+   "expense": 160000,
+   "memo": "카페대너리스 (음료)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 124,
+   "month": 7,
+   "day": 18,
+   "category": "여름수련회",
+   "summary": "여름수련회 3일차 식사",
+   "income": 0,
+   "expense": 54000,
+   "memo": "곰아줌 칼국수",
+   "payer": "찬조",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 125,
+   "month": 7,
+   "day": 18,
+   "category": "여름수련회",
+   "summary": "여름수련회 3일차 식사",
+   "income": 0,
+   "expense": 105000,
+   "memo": "곰아줌 칼국수",
+   "payer": "찬조",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 126,
+   "month": 7,
+   "day": 18,
+   "category": "여름수련회",
+   "summary": "여름수련회 3일차 식사",
+   "income": 0,
+   "expense": 246000,
+   "memo": "곰아줌 칼국수",
+   "payer": "찬조",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 127,
+   "month": 7,
+   "day": 19,
+   "category": "",
+   "summary": "여름수련회 찬조",
+   "income": 1000000,
+   "expense": 0,
+   "memo": "남전도회:10만, 장립집사회:5만, 권사회:5만, 김준태 집사님:20만, 양강규 집사님:20만, 김종숙 권사님:10만, 이상헌 장로님:30만",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 128,
+   "month": 7,
+   "day": 19,
+   "category": "여름수련회",
+   "summary": "여름수련회 유류비",
+   "income": 0,
+   "expense": 50000,
+   "memo": "지에스칼텍스",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 129,
+   "month": 7,
+   "day": 19,
+   "category": "여름수련회",
+   "summary": "여름수련회 버스대절비",
+   "income": 0,
+   "expense": 380000,
+   "memo": "",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 130,
+   "month": 7,
+   "day": 19,
+   "category": "임원모임",
+   "summary": "임원 회의 식사",
+   "income": 0,
+   "expense": 66800,
+   "memo": "브런치빈",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 131,
+   "month": 7,
+   "day": 20,
+   "category": "군복무자",
+   "summary": "군 입대자 선물",
+   "income": 0,
+   "expense": 22400,
+   "memo": "올리브영 (선크림)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 132,
+   "month": 7,
+   "day": 21,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 870000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 133,
+   "month": 7,
+   "day": 24,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 80100,
+   "memo": "맘스터치 (8명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "x",
+   "extra": {}
+  },
+  {
+   "id": 134,
+   "month": 7,
+   "day": 24,
+   "category": "여름수련회",
+   "summary": "여름수련회 유류비",
+   "income": 0,
+   "expense": 50000,
+   "memo": "하남풀페이주유소",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 135,
+   "month": 7,
+   "day": 31,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 15900,
+   "memo": "쿠팡 (휴대용 선풍기)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 136,
+   "month": 8,
+   "day": 1,
+   "category": "",
+   "summary": "생일차 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": true,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 137,
+   "month": 8,
+   "day": 1,
+   "category": "겨울수련회",
+   "summary": "27 겨울수련회 답사 식사",
+   "income": 0,
+   "expense": 90000,
+   "memo": "대부객주 (5명)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 138,
+   "month": 8,
+   "day": 1,
+   "category": "겨울수련회",
+   "summary": "27 겨울수련회 답사 간식",
+   "income": 0,
+   "expense": 18500,
+   "memo": "오헬모에드 (커피)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 139,
+   "month": 8,
+   "day": 2,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 103200,
+   "memo": "파리바게뜨 (케익)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 140,
+   "month": 8,
+   "day": 2,
+   "category": "여름수련회",
+   "summary": "여름수련회 찬조 감사 선물",
+   "income": 0,
+   "expense": 46200,
+   "memo": "쿠팡 (견과류 간식)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 141,
+   "month": 8,
+   "day": 4,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 930000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 142,
+   "month": 8,
+   "day": 6,
+   "category": "겨울수련회",
+   "summary": "27 겨울수련회 장소 예약금",
+   "income": 0,
+   "expense": 80900,
+   "memo": "엔케렘 수양관",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 143,
+   "month": 8,
+   "day": 21,
+   "category": "야유회",
+   "summary": "야유회 이용권 구매",
+   "income": 0,
+   "expense": 343365,
+   "memo": "스몹 (15장)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 144,
+   "month": 8,
+   "day": 22,
+   "category": "",
+   "summary": "성경학교 교사 격려금",
+   "income": 560000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 145,
+   "month": 8,
+   "day": 23,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 13900,
+   "memo": "베스킨라벤스 (1순)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 146,
+   "month": 8,
+   "day": 23,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 17400,
+   "memo": "베스킨라벤스",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 147,
+   "month": 8,
+   "day": 23,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 38700,
+   "memo": "설빙 (3순)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 148,
+   "month": 8,
+   "day": 30,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 27200,
+   "memo": "파리바게뜨 (1순)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 149,
+   "month": 8,
+   "day": 30,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 34100,
+   "memo": "프롬더스크래치 (2순)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 150,
+   "month": 8,
+   "day": 30,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 13800,
+   "memo": "쿠팡 (보조배터리 x 2)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 151,
+   "month": 8,
+   "day": 30,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 13800,
+   "memo": "쿠팡 (보조배터리 x 2)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 152,
+   "month": 8,
+   "day": 30,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 13800,
+   "memo": "쿠팡 (보조배터리 x 2)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 153,
+   "month": 8,
+   "day": 30,
+   "category": "생일자",
+   "summary": "선물 쇼핑백",
+   "income": 0,
+   "expense": 26400,
+   "memo": "쿠팡 (선물 쇼핑백 20개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 154,
+   "month": 9,
+   "day": 1,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 522000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 155,
+   "month": 9,
+   "day": 3,
+   "category": "여름수련회",
+   "summary": "27 여름수련회 예약금",
+   "income": 0,
+   "expense": 1100000,
+   "memo": "웰컴빌리지",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 156,
+   "month": 9,
+   "day": 4,
+   "category": "",
+   "summary": "여름 수련회 자량 지원비",
+   "income": 300000,
+   "expense": 0,
+   "memo": "교육위원회",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 157,
+   "month": 9,
+   "day": 6,
+   "category": "",
+   "summary": "생일자 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 158,
+   "month": 9,
+   "day": 6,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 109500,
+   "memo": "파리바게뜨 (케익 3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 159,
+   "month": 9,
+   "day": 11,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 73200,
+   "memo": "버거킹 (4개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 160,
+   "month": 9,
+   "day": 11,
+   "category": "야유회",
+   "summary": "야유회 게임 물품",
+   "income": 0,
+   "expense": 79100,
+   "memo": "쿠팡 (윷놀이 세트 2개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 161,
+   "month": 9,
+   "day": 14,
+   "category": "야유회",
+   "summary": "야유회 상품",
+   "income": 0,
+   "expense": 401300,
+   "memo": "쿠팡(블루투스 스피커, 초콜릿)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 162,
+   "month": 9,
+   "day": 18,
+   "category": "야유회",
+   "summary": "야유회 진행 물품",
+   "income": 0,
+   "expense": 56160,
+   "memo": "쿠팡 (스피커)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 163,
+   "month": 9,
+   "day": 18,
+   "category": "야유회",
+   "summary": "야유회 진행 물품",
+   "income": 0,
+   "expense": 5740,
+   "memo": "쿠팡 (음향젠더)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 164,
+   "month": 9,
+   "day": 19,
+   "category": "",
+   "summary": "예금 이자",
+   "income": 594,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 165,
+   "month": 9,
+   "day": 19,
+   "category": "야유회",
+   "summary": "야유회 식사",
+   "income": 0,
+   "expense": 183000,
+   "memo": "띤띤드타마린드 (쌀국수)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 166,
+   "month": 9,
+   "day": 19,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 43200,
+   "memo": "투썸플레이스 (커피)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 167,
+   "month": 9,
+   "day": 21,
+   "category": "",
+   "summary": "야유회 상품 환불",
+   "income": 31410,
+   "expense": 0,
+   "memo": "쿠팡( 초콜릿)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 168,
+   "month": 9,
+   "day": 21,
+   "category": "",
+   "summary": "야유회 상품 환불",
+   "income": 29170,
+   "expense": 0,
+   "memo": "쿠팡(블루투스 스피커)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 169,
+   "month": 9,
+   "day": 22,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 550000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 170,
+   "month": 9,
+   "day": 24,
+   "category": "여름수련회",
+   "summary": "여름수련회 교사 격려금",
+   "income": 0,
+   "expense": 560000,
+   "memo": "",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 171,
+   "month": 9,
+   "day": 29,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 47000,
+   "memo": "쿠팡 (핸드크림)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 172,
+   "month": 10,
+   "day": 4,
+   "category": "",
+   "summary": "생일자 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 173,
+   "month": 10,
+   "day": 4,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 106000,
+   "memo": "파리바게뜨 (케익)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 174,
+   "month": 10,
+   "day": 6,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 540000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 175,
+   "month": 10,
+   "day": 9,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 41000,
+   "memo": "싸다김밥 (김밥)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 176,
+   "month": 10,
+   "day": 15,
+   "category": "특별행사간식",
+   "summary": "특별새벽기도 간식",
+   "income": 0,
+   "expense": 22750,
+   "memo": "쿠팡 (초코우유)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 188,
+   "month": 10,
+   "day": 15,
+   "category": "특별행사간식",
+   "summary": "특별새벽기도 간식",
+   "income": 0,
+   "expense": 87840,
+   "memo": "쿠팡(도넛)",
+   "payer": "",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 177,
+   "month": 10,
+   "day": 16,
+   "category": "특별행사간식",
+   "summary": "특새 준비 식사",
+   "income": 0,
+   "expense": 4200,
+   "memo": "이마트24 (콜라)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 178,
+   "month": 10,
+   "day": 16,
+   "category": "특별행사간식",
+   "summary": "특새 준비 식사",
+   "income": 0,
+   "expense": 56600,
+   "memo": "육회바른연어",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 179,
+   "month": 10,
+   "day": 16,
+   "category": "특별행사간식",
+   "summary": "특새 준비 식사",
+   "income": 0,
+   "expense": 16500,
+   "memo": "베스킨라벤스",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 180,
+   "month": 10,
+   "day": 23,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 19700,
+   "memo": "KFC (버거 2개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 181,
+   "month": 10,
+   "day": 25,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 49100,
+   "memo": "프롬더스크래치 (빵, 음료 - 2순)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 182,
+   "month": 10,
+   "day": 28,
+   "category": "생일자",
+   "summary": "생일자 선물",
+   "income": 0,
+   "expense": 15490,
+   "memo": "쿠팡 (핸드크림 2개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "x",
+   "extra": {}
+  },
+  {
+   "id": 187,
+   "month": 10,
+   "day": 31,
+   "category": "",
+   "summary": "특새 간식 지원비",
+   "income": 87840,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 183,
+   "month": 11,
+   "day": 1,
+   "category": "생일자",
+   "summary": "생일자 케익",
+   "income": 0,
+   "expense": 104500,
+   "memo": "파리바게뜨 (케익 3개)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 184,
+   "month": 11,
+   "day": 1,
+   "category": "임원모임",
+   "summary": "임원 식사",
+   "income": 0,
+   "expense": 280500,
+   "memo": "비스트로베네토 (9명)",
+   "payer": "찬조",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 185,
+   "month": 11,
+   "day": 1,
+   "category": "",
+   "summary": "생일자 케익 찬조",
+   "income": 100000,
+   "expense": 0,
+   "memo": "유경화 권사님",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 186,
+   "month": 11,
+   "day": 3,
+   "category": "수험생격려",
+   "summary": "수험색 격려 선물",
+   "income": 0,
+   "expense": 31250,
+   "memo": "쿠팡 (간식, 편지지)",
+   "payer": "준상",
+   "remitted": true,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 189,
+   "month": 11,
+   "day": 3,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 502000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 209,
+   "month": 11,
+   "day": 13,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 17500,
+   "memo": "BHC (치킨)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 210,
+   "month": 11,
+   "day": 13,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 22000,
+   "memo": "BHC (치킨)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 190,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 회비",
+   "income": 340000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 192,
+   "month": 11,
+   "day": 15,
+   "category": "",
+   "summary": "청년부 예산 청구",
+   "income": 550000,
+   "expense": 0,
+   "memo": "",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 195,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 32500,
+   "memo": "카페이클립스",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 196,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 티켓비",
+   "income": 0,
+   "expense": 357500,
+   "memo": "롯데월드 티켓 (10장)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 197,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 티켓비",
+   "income": 0,
+   "expense": 357500,
+   "memo": "롯데월드 티켓 (10장)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 198,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 45500,
+   "memo": "롯데월드 (핫도그)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 199,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 15000,
+   "memo": "롯데월드  (츄러스)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 200,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 식사",
+   "income": 0,
+   "expense": 98100,
+   "memo": "롯데월드 (케밥)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 201,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 6000,
+   "memo": "롯데월드 (아이스크림)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 202,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 15700,
+   "memo": "픽베이크 (커피)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 203,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 식사",
+   "income": 0,
+   "expense": 142200,
+   "memo": "롯데월드 라라코스트",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 204,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 43900,
+   "memo": "디저티스트 (커피)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 205,
+   "month": 11,
+   "day": 15,
+   "category": "야유회",
+   "summary": "야유회 간식",
+   "income": 0,
+   "expense": 36000,
+   "memo": "롯데월드 (츄러스)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 207,
+   "month": 11,
+   "day": 20,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 30700,
+   "memo": "버거킹 (3개)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 206,
+   "month": 11,
+   "day": 22,
+   "category": "순모임",
+   "summary": "순모임 간식",
+   "income": 0,
+   "expense": 31200,
+   "memo": "프롬더스크래치",
+   "payer": "준상",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  },
+  {
+   "id": 208,
+   "month": 11,
+   "day": 27,
+   "category": "마중물기도회",
+   "summary": "마중물 기도회 식사",
+   "income": 0,
+   "expense": 64100,
+   "memo": "한솥도시락 (8개)",
+   "payer": "",
+   "remitted": false,
+   "receipt": "",
+   "extra": {}
+  },
+  {
+   "id": 211,
+   "month": 11,
+   "day": 30,
+   "category": "여름수련회",
+   "summary": "여름수련회 대관료 예약금",
+   "income": 0,
+   "expense": 800000,
+   "memo": "(주) 타운웍스",
+   "payer": "",
+   "remitted": false,
+   "receipt": "o",
+   "extra": {}
+  }
+ ],
+ "next_id": 212,
+ "next_col": 1,
+ "receipts": {
+  "183": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_183_9d646dd8.jpg"
+   ],
+   "ocr": {
+    "11월_183_9d646dd8.jpg": {
+     "date": "2026-11-01",
+     "amount": 110500,
+     "store": "파리 바게 뜨 위례 아트 리버 점",
+     "text": "파리 바게 뜨 위례 아트 리버 점\n주문번호: IS3RFU\n2026-11-01 11:28\n마이넘버원 (18cm) 36,500원\n케이크 배달 패키지\n케이크 칼\n5개\n선택안함\n초코반 딸기반 케이크 (18cm) 36,000원\n서해안하\n서태아하\n케이크 배달 패키지\n케이크 칼\n고구마반 생크림반 케이크 36,000원\n(18cm)\n선택안함\n선택안함\n케이크 배달 패키지\n케이크 칼\n주문금액 108,500원\n배달비\n즉시할인 -3,000원\n할인금액 -1,000원",
+     "fp": "5dc9910546fb690e"
+    }
+   },
+   "ack": "amount:104,500원>110,500원"
+  },
+  "184": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_184_99bc9d10.jpg"
+   ],
+   "ocr": {
+    "11월_184_99bc9d10.jpg": {
+     "date": "",
+     "amount": 280500,
+     "store": "가드 하 (일수",
+     "text": "가드 하 (일수 」\n사업시'편호 215 불;.스쇼&베네토\n*罸웃/올11心혁&l로。25瞿1상;뉴 1。드\n20箍7후0/9불毚s;l地SIØ,\n열수법호 . 50\n상품\n단가 수량 금액\n19.000 2 38,000\n스 23,000 1 23!000\n배산들리조포 (토마토)\n해사물오이스터\n280. 500\n,十 드• 280,500\n255,000\n25, 500\n드*썱J.호斟마스타 53f務0부啄:삖**월:層\n(2, 일 시] 2026-17-이 19 35•39\n인 번 회 KOVAN 24148334\n드매회\n25,500\n-신용 카드 전표\n2W26110710000050",
+     "fp": "a8e064539bce23fe"
+    }
+   }
+  },
+  "186": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_0_83ba0d33.jpg"
+   ],
+   "ocr": {
+    "새내역_0_83ba0d33.jpg": {
+     "date": "2026-11-03",
+     "amount": 31250,
+     "store": "",
+     "text": "2026. 11.3 주문 주문번호 4104025417242\n결제 정보\n상품 가격 28,250 원\n배송비 3,000 원\n쿠팡와우카드(KB국민) / 일시불 31 ,250 원\n총 결제금액 31 ,250 원",
+     "fp": "98e613f7ecabde46"
+    }
+   }
+  },
+  "188": {
+   "selected": false,
+   "span": 1,
+   "photos": [
+    "새내역_0_6174f943.jpg"
+   ],
+   "ocr": {
+    "새내역_0_6174f943.jpg": {
+     "date": "2026-10-15",
+     "amount": 87840,
+     "store": "쿠팡(주)",
+     "text": "결제정보\n카드종류 쿠팡와우카드(KB국민)\n거래종류 신용거래\n할부개월 일시불\n카드번호 944542******300*\n거래일시 2026/10/15 12:32:02\n승인번호 30001960\n구매정보\n주문번호 4103618291435\n상품명 크리스피크림도넛 오리지널\n글레이즈드, 489, 3개입, 6\n과세금액 79,855원\n비과세금액\n부가세 7,985원\n합계금액 87,840원\n이용상점정보\n판매자상호 쿠팡(주)\n판매자 사업자등록번호 120-88-00767\n판매자주소 서울특별시 광진구 아차산로\n412 (자양동) 2층",
+     "fp": "faa64b822cb45e96"
+    }
+   }
+  },
+  "195": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_0_83b75da7.jpg"
+   ],
+   "ocr": {
+    "새내역_0_83b75da7.jpg": {
+     "date": "2026-11-15",
+     "amount": 32500,
+     "store": "카페이클립스",
+     "text": "카페이클립스\n-32,500원\n거래일시 2026.11.15 14:46:08\n거래구분 체크\n거래내용\n상대은행\n상대계좌 5389032788427097",
+     "fp": "6adea3d2ebb5bc6a"
+    }
+   }
+  },
+  "196": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_1_4dd11cf2.jpg"
+   ],
+   "ocr": {
+    "새내역_1_4dd11cf2.jpg": {
+     "date": "",
+     "amount": 357500,
+     "store": "어드벤처",
+     "text": "어드벤처\nLOTTE WORLD\nADVENTURE 219-85-00014 1 권오상 1 1661-2000\n서울특별시 송파구 올림픽로 240 롯데월드\n어드벤처\n판매 2026-11-1515:09 거래번호 2508-3582\n티켓명 단가 수량 금액\n* AFTER 4 종합이용권\n35,750 10 357,500\n어른\n합계 357,500\n스마트결제 357,500\n부가세 면세 물품 가액 30,000\n부가세 과세 물품 가액 297,730\n부가세 29,770\nL.POINT 내역\n고객번호 871040******6475\n승인번호 155131962\n적립 포인트 357\n가용 포인트 1,850\n잔여 포인트 1850\n상품명 앞에 * 표시가 되어있는 품목은 부가세 면세 품목입니다.",
+     "fp": "abe554cab06d8b83"
+    }
+   }
+  },
+  "197": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_2_4fcd0176.jpg"
+   ],
+   "ocr": {
+    "새내역_2_4fcd0176.jpg": {
+     "date": "",
+     "amount": 327503,
+     "store": "국 어드벤처",
+     "text": "국 어드벤처\nLOTTE WORLD 219-85-00014 1 권오상 I\nADVENTURE\n1661-2000\n서울특별시 송파구 올림픽로 240\n롯데월드 어드벤처\n판매 2026-11-1515:09 거래번호 2508-3578\n티켓명 단가 수량\n* AFTER 4 종합이용권\n35,750 10 357,500\n어른\n0 357,500\n스마트결제 357,500\n부가세 면세 물품 가액 30,000\n부가세 과세 물품 가액 297,730\n부가세 29,770\nLPOINT 내역\n고객번호 871058******9860\n승인번호 155131661\n적립 포인트 357\n가용 포인트 440\n잔여 포인트 440\n상품명 잎에 * 표시가 되어있는 품목은 부가세 면세 품목입니다.",
+     "fp": "fb904a20624efae5"
+    }
+   },
+   "ack": "amount:357,500원>327,503원"
+  },
+  "198": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_3_3e42c8a6.jpg"
+   ],
+   "ocr": {
+    "새내역_3_3e42c8a6.jpg": {
+     "date": "2026-11-15",
+     "amount": 45500,
+     "store": "(주)호텔롯데롯데월드",
+     "text": "5:20싷` 5G\n상세내역\n(주)호텔롯데롯데월드\n45,500 원\n부가세 0원\n봉사료 0원\n보증금 액 0원\n[본인]경기청년 YoungHana+\nHANA MASTER 1 5242-42 -4096\n환율 최대 100% 우대\n트래블로그 알아보기 >\n매입금액\n매입할인금액\n포인트 사용 OP\n거래일시 2026.11.15 17:17:40",
+     "fp": "28b9aea1a10061e1"
+    }
+   }
+  },
+  "199": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_4_25ed8df3.jpg"
+   ],
+   "ocr": {
+    "새내역_4_25ed8df3.jpg": {
+     "date": "2026-11-15",
+     "amount": 15000,
+     "store": "(주)호텔롯데 롯데월",
+     "text": "(주)호텔롯데 롯데월\n-15,000원\n거래일시 2026.11.15 17:15:41\n거래구분\n거래내용\n상대은행\n상대계좌 5389032788427097",
+     "fp": "63501b3e59d60f00"
+    }
+   }
+  },
+  "200": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_5_5625424b.jpg"
+   ],
+   "ocr": {
+    "새내역_5_5625424b.jpg": {
+     "date": "2026-11-15",
+     "amount": 98100,
+     "store": "(주)호텔롯데 롯데월",
+     "text": "(주)호텔롯데 롯데월\n-98,100원\n거래일시 2026.11.15 20:03:59\n거래구분\n거래내용\n상대은행\n상대계좌 5389032788427097",
+     "fp": "aedcc1db0a9abce6"
+    }
+   }
+  },
+  "201": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "새내역_6_a3c811f7.jpg"
+   ],
+   "ocr": {
+    "새내역_6_a3c811f7.jpg": {
+     "date": "2026-11-15",
+     "amount": 6000,
+     "store": "(주)호텔롯데 롯데월",
+     "text": "(주)호텔롯데 롯데월\n-6,000원\n거래일시 2026.11.15 20:06:06\n거래구분\n거래내용\n상대은행\n상대계좌 5389032788427097",
+     "fp": "0b8df6ac5c61c94f"
+    }
+   }
+  },
+  "202": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_202_96ef0ba1.jpg"
+   ],
+   "ocr": {
+    "11월_202_96ef0ba1.jpg": {
+     "date": "2026-11-15",
+     "amount": 151700,
+     "store": "ilt크) 1슴 109114오 (무)05623",
+     "text": "[ 명 수 즘]-지凹얭\n프!배이크 삼십본심 / 634-81-03833 / 김Ad윹\n시물 쉬1|구 식수오수로 268 (술llt동. 경님레l()曰\nilt크) 1슴 109~114오 (무)05623\n02-423-6348 / 20261115-이 •0071\n2026-11-15 15!07:29\n심 품 낟,1 단 기 수방 금 액\nEVJ 아메리카도 IC L900 3 5,700\nICE 4.500 1 4.500\n>L伍1\n납기리IF.]l ONLY ICE 5.500 1 5.500\n모상\n진동발/\n151 700\n부가세 과세물풐가백 14.273\n가 세 1.427\n*** 신용습인심보(고객용) [1] ***\n카 드 종 류\n카 드 빈 모. 4738%3*”****-7011 KB국민제크\n입 부 원 입시불\n픈! 배 금 액\n14.273\n인 금 (객: 1.427\n슴 인 빈 모: 30026943 15.700\n인 입 시: 2026-11-[5 15:07:30\n기f행점 민호: 00120249898\n[멈수숰 재습력1 2026-[1_15 15.羽7!34",
+     "fp": "08bac8bf024d8d66"
+    }
+   },
+   "ack": "amount:15,700원>151,700원"
+  },
+  "203": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_203_f0255493.jpg"
+   ],
+   "ocr": {
+    "11월_203_f0255493.jpg": {
+     "date": "",
+     "amount": 1142200,
+     "store": "회호믿렛데 렛cl牋드",
+     "text": "0 (회호믿렛데 렛cl牋드\n219또″4 권 오 상\nLOTTE WORLD 송파구 용원]피로 240 健1|巓1″\nADVENI URE\n[ 고 객 용 (매출)\n등록업장 : 라라코스트\n등록일天h : 20261115 19:59 0288\n포스번호 : 1447 전표번호\n사 원 : 이용의 사원번호 : 21500966\n라라) 라라크스트 (ADV. )\n02032088 14기200 1 142, 200\n142,200\n신용카드 142, 200\n부가세 면세 들품 가액 0\n부가세 과세 올품 가액 129, 273\n12, 927\n[카 드 명 침] : KB국민카드\n[카 드 번 호] : 47385327****701*\n[대리점 코드] • 00003659652\n[활 부 개 월] 일시불\n[정 구 금 액] : 142, 200\n[승 인 번 호」 30026967\n*당사는 내부 관리 기준에 따라 무통장(계좌\n이제) 방식의 거래를 진행하지 않습니다.",
+     "fp": "72f0b81920068949"
+    }
+   },
+   "ack": "amount:142,200원>1,142,200원"
+  },
+  "204": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_204_35b623e4.jpg"
+   ],
+   "ocr": {
+    "11월_204_35b623e4.jpg": {
+     "date": "2026-11-15",
+     "amount": 43900,
+     "store": "디저E스트",
+     "text": "디저E`스트\n43,900원\n결제방법 신용카드(KB국민카드)\n매입사명 KB국민\n카드번호 -국 34356730********\n할부기간 일시불\n부가세액 3,990\n공급가액 39,910\n승인번호 30025848\n승인일시 2026-11-15 14:46:46\n가맹점번호 00095036298\n메뉴명 단가 수량 금액\n카페라떼ICE 5,800 1 5,800\n들처`라떠` 6,300 6,300\n콜드브孕 5,600 5,800\n자용에이드 6,500 6,500\n오렌지레본에이드 6,500 3 19,500\n결제금액 43,900\n상호 디저티스트\n류항웅\n대표\n사업자등록번호 515-47-00550\n대표번호 010-5727-3105\n서울 송파구 송파대로48길 37 호수\n임광아파트 상가동\n법1f1 . KT-GIGA2Cwave2 8F 46\n하』 : fed5fe8335",
+     "fp": "535f28a2ed83df8f"
+    }
+   }
+  },
+  "205": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_205_9428ab53.jpg"
+   ],
+   "ocr": {
+    "11월_205_9428ab53.jpg": {
+     "date": "",
+     "amount": 36000,
+     "store": "(주)호u데 것더櫬드",
+     "text": "(주)호u*데 것더櫬드\n219~㈌14 오 상\nLOI 1 E WORLD 송파구 꾜피로 2설) 1W1圊1•쑈m\nADVEN URE\n[고객 용 (매출) ]-\n등뤀업장 : 스낵산호세\n등록일天h : 20261115 17:58\n모스번호 : 1010 전표번호 • 0489\n사 원 명 : 연건이-以}원번호 • 25120077\n츄러스-N\n02038715 4,500 8 36, 000\n36,00년\n신용카드 36, 000\n부기)`{! 년치: 기책\n부가세 과세 볼품 가액 32, 727\n3,273\n[카 드 명 침] KB국민카드\n[카 드 번 호] 47385327**灑*701*\n[대리점 코드] • 00003659652\n[말 부 개 월] 일시불\n[정 구 금 액] 36, 000\n[승 인 번 호」 • 30026956\n*당사는 내부 관리 기준에 따라 무통장(계좌\n이제) 방식의 거래를 진행이지 않습니다.\n\\넓테 \\ l\\l | \\ll \\III 1 1| IIIII IIII | IIII II II II ′〃ㆍ llll I",
+     "fp": "efb8b6a5d85314d0"
+    }
+   }
+  },
+  "206": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_206_07e16dd5.jpg"
+   ],
+   "ocr": {
+    "11월_206_07e16dd5.jpg": {
+     "date": "",
+     "amount": 31200,
+     "store": "프롬더스크래치",
+     "text": "프롬더스크래치\n-31,200원\n거래일시 2026.1 1.22 15:02:34\n거래구분\n거래내용\n상대은행\n상대계좌 5389032788427097\n상대계좌 예금주명\n메모 최대 25자까지 입력",
+     "fp": "443c4f4c320759c2"
+    }
+   }
+  },
+  "211": {
+   "selected": true,
+   "span": 1,
+   "photos": [
+    "11월_211_ff80467d.jpg"
+   ],
+   "ocr": {
+    "11월_211_ff80467d.jpg": {
+     "date": "2026-11-30",
+     "amount": 800000,
+     "store": "(주) 타운웍스",
+     "text": "(주 ) 타운웍스\n-800,000원 다시이체\n거래일시 2026.11.30 13:50:17\n거래구분 스마트뱅킹\n거래내용\n상대은행 신한\n상대계좌 100038035354\n상대계좌 예금주명 (주 ) 타운웍스\n메모 최대 25자까지 입력",
+     "fp": "25960d7beea2eca7"
+    }
+   }
+  }
+ },
+ "receipt_start_no": 1,
+ "share_link": "https://wnstkd2002.github.io/resultWebPage/",
+ "history": [
+  {
+   "t": "2026-11-02T11:02:20",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 1/3 순모임 간식: 출력 체크",
+    "영수증 1/9 마중물 기도회 식사: 출력 체크",
+    "영수증 1/16 리더수련회 현수막: 출력 체크",
+    "영수증 1/23 리더수련회 1일차 저녁식사: 출력 체크",
+    "영수증 1/23 리더수련회 간식: 출력 체크",
+    "영수증 1/23 리더수련회 간식: 출력 체크",
+    "… 외 7건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:22",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 2/1 생일자 선물: 출력 체크",
+    "영수증 2/6 마중물기도회 식사: 출력 체크",
+    "영수증 2/9 겨울수련회 단체티 배송비: 출력 체크",
+    "영수증 2/9 겨울수련회 현수막: 출력 체크",
+    "영수증 2/9 겨울수련회 단체티 추가 구매: 출력 체크",
+    "영수증 2/10 청년부 예산 청구: 출력 체크",
+    "… 외 26건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:24",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 3/1 생일자 케익: 출력 체크",
+    "영수증 3/2 군입대자 선물: 출력 체크",
+    "영수증 3/11 청년부 예산 청구: 출력 체크",
+    "영수증 3/13 마중물기도회 식사: 출력 체크",
+    "영수증 3/15 토너먼트대회 물품: 출력 체크",
+    "영수증 3/17 청년부 예산 청구: 출력 체크",
+    "… 외 4건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:25",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 4/2 동현 시네마 간식: 출력 체크",
+    "영수증 4/10 마중물기도회 식사: 출력 체크",
+    "영수증 4/16 청년부 예산 청구: 출력 체크",
+    "영수증 4/19 순모임 간식: 출력 체크",
+    "영수증 4/24 마중물기도회 식사: 출력 체크",
+    "영수증 4/26 순모임 간식: 출력 체크",
+    "… 외 2건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:27",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 5/2 생일자 케익 찬조: 출력 체크",
+    "영수증 5/2 야유회 점심 식사: 출력 체크",
+    "영수증 5/2 야유회 점심 식사: 출력 체크",
+    "영수증 5/2 야유회 간식: 출력 체크",
+    "영수증 5/2 야유회 간식: 출력 체크",
+    "영수증 5/2 야유회 간식: 출력 체크",
+    "… 외 10건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:28",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 6/2 생일자 선물: 출력 체크",
+    "영수증 6/3 생일자 선물: 출력 체크",
+    "영수증 6/4 여름수련회 답사 식사: 출력 체크",
+    "영수증 6/7 생일자 케익 찬조: 출력 체크",
+    "영수증 6/7 생일자 케익: 출력 체크",
+    "영수증 6/12 마중물 기도회 식사: 출력 체크",
+    "… 외 5건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:29",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 7/1 생일자 케익 찬조: 출력 체크",
+    "영수증 7/4 생일자 선물: 출력 체크",
+    "영수증 7/5 생일자 케익: 출력 체크",
+    "영수증 7/5 여름수련회 홍보물: 출력 체크",
+    "영수증 7/5 여름수련회 물품: 출력 체크",
+    "영수증 7/7 여름수련회 티셔츠: 출력 체크",
+    "… 외 39건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:30",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 8/1 생일차 케익 찬조: 출력 체크",
+    "영수증 8/1 27 겨울수련회 답사 식사: 출력 체크",
+    "영수증 8/1 27 겨울수련회 답사 간식: 출력 체크",
+    "영수증 8/2 생일자 케익: 출력 체크",
+    "영수증 8/2 여름수련회 찬조 감사 선물: 출력 체크",
+    "영수증 8/4 청년부 예산 청구: 출력 체크",
+    "… 외 12건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:31",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 9/1 청년부 예산 청구: 출력 체크",
+    "영수증 9/3 27 여름수련회 예약금: 출력 체크",
+    "영수증 9/4 여름 수련회 자량 지원비: 출력 체크",
+    "영수증 9/6 생일자 케익 찬조: 출력 체크",
+    "영수증 9/6 생일자 케익: 출력 체크",
+    "영수증 9/11 마중물 기도회 식사: 출력 체크",
+    "… 외 12건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:32",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 10/4 생일자 케익 찬조: 출력 체크",
+    "영수증 10/4 생일자 케익: 출력 체크",
+    "영수증 10/6 청년부 예산 청구: 출력 체크",
+    "영수증 10/9 마중물 기도회 식사: 출력 체크",
+    "영수증 10/15 특별새벽기도 간식: 출력 체크",
+    "영수증 10/16 특새 준비 식사: 출력 체크",
+    "… 외 5건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:54",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/1 생일자 케익: 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:02:57",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 1/3 순모임 간식: 출력 체크 해제",
+    "영수증 1/9 마중물 기도회 식사: 출력 체크 해제",
+    "영수증 1/16 리더수련회 현수막: 출력 체크 해제",
+    "영수증 1/23 리더수련회 1일차 저녁식사: 출력 체크 해제",
+    "영수증 1/23 리더수련회 간식: 출력 체크 해제",
+    "영수증 1/23 리더수련회 간식: 출력 체크 해제",
+    "… 외 177건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:03:53",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/30 생일자 선물: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:03:59",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/1 생일차 케익 찬조: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:02",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/1 27 겨울수련회 답사 식사: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:02",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/1 27 겨울수련회 답사 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:03",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/2 생일자 케익: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:03",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/2 여름수련회 찬조 감사 선물: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:03",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/4 청년부 예산 청구: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:03",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/4 청년부 예산 청구: 송금 완료 해제"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:04",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/6 27 겨울수련회 장소 예약금: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:04",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/21 야유회 이용권 구매: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:05",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/4 청년부 예산 청구: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:06",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/4 청년부 예산 청구: 송금 완료 해제"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:09",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/23 순모임 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:09",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/23 순모임 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:09",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/23 순모임 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:09",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/30 순모임 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:10",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/30 순모임 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:10",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/30 생일자 선물: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:12",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/30 생일자 선물: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:12",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "8/30 선물 쇼핑백: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:24",
+   "u": "user2",
+   "a": "송금 완료 표시",
+   "d": [
+    "2/27 마중물기도회 식사: 송금 완료 완료",
+    "3/1 생일자 케익: 송금 완료 완료",
+    "3/2 군입대자 선물: 송금 완료 완료",
+    "3/13 마중물기도회 식사: 송금 완료 완료",
+    "3/15 토너먼트대회 물품: 송금 완료 완료",
+    "3/22 토너먼트대회 우승 상금: 송금 완료 완료",
+    "… 외 70건"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:26",
+   "u": "user2",
+   "a": "송금 완료 표시",
+   "d": [
+    "7/15 여름수련회 식료품: 송금 완료 완료",
+    "7/15 여름수련회 식료품: 송금 완료 완료",
+    "7/15 여름수련회 식료품: 송금 완료 완료",
+    "7/15 여름수련회 식료품: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:27",
+   "u": "user2",
+   "a": "송금 완료 표시",
+   "d": [
+    "7/18 여름수련회 3일차 식사: 송금 완료 완료",
+    "7/18 여름수련회 3일차 식사: 송금 완료 완료",
+    "7/18 여름수련회 3일차 식사: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:28",
+   "u": "user2",
+   "a": "송금 완료 표시",
+   "d": [
+    "7/5 여름수련회 홍보물: 송금 완료 완료",
+    "7/8 여름수련회 현수막: 송금 완료 완료",
+    "7/10 여름수련회 물품: 송금 완료 완료",
+    "7/15 여름수련회 여행자보험: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:04:28",
+   "u": "user2",
+   "a": "송금 완료 표시",
+   "d": [
+    "5/2 야유회 간식: 송금 완료 완료",
+    "5/2 야유회 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:14:38",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11/1 (적요 없음) (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:14:49",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 (적요 없음): 예산항목 (빈칸) → '임원모임'"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:14:58",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 임원 식사: 적요 (빈칸) → '임원 식사'"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:15:15",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11/1 (적요 없음) (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:15:21",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 생일자 케익 찬조: 적요 (빈칸) → '생일자 케익 찬조'"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:15:25",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 생일자 케익 찬조: 수입금액 (빈칸) → 100,000"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:15:33",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 생일자 케익 찬조: 비고 (빈칸) → '유경화 권사님'"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:24:31",
+   "u": "user2",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/1 임원 식사: 영수증 출력 빈칸 → ✓",
+    "영수증 11/1 임원 식사: 사진 +1장, 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:24:32",
+   "u": "user2",
+   "a": "영수증 글자 인식",
+   "d": [
+    "11/1 임원 식사: 지출금액 (빈칸) → 280,500, 비고 (빈칸) → '사8별 기5.dl스트'",
+    "영수증 11/1 임원 식사: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:25:12",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 임원 식사: 비고 '사8별 기5.dl스트' → '비스트로베네토 (9명)'"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:25:29",
+   "u": "user2",
+   "a": "영수증 스캔 보정",
+   "d": [
+    "영수증 11/1 임원 식사: 사진 스캔 보정"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:25:32",
+   "u": "user2",
+   "a": "영수증 다시 읽기",
+   "d": [
+    "영수증 11/1 임원 식사: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:25:32",
+   "u": "user2",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/1 임원 식사: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:27:53",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/1 생일자 케익: 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-02T11:28:01",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/1 생일자 케익: 출력 체크 해제",
+    "영수증 11/1 임원 식사: 출력 체크 해제"
+   ]
+  },
+  {
+   "t": "2026-11-02T13:09:24",
+   "u": "user2",
+   "a": "내역 날짜 수정",
+   "d": [
+    "11/2 임원 식사: 일 1일 → 2일"
+   ]
+  },
+  {
+   "t": "2026-11-02T13:09:33",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 임원 식사: 일 2일 → 1일"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:48:02",
+   "u": "user2",
+   "a": "사진으로 새 내역 만들기",
+   "d": [
+    "추가: 11/3 (적요 없음) (지출 31,250원)",
+    "영수증 11/3 (적요 없음): 사진 +1장, 출력 체크, 새 줄 표시 켜짐"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:48:17",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/3 (적요 없음): 예산항목 (빈칸) → '수험생격려'"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:48:24",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/3 수험색 격려 선물: 적요 (빈칸) → '수험색 격려 선물'"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:48:39",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/3 수험색 격려 선물: 비고 (빈칸) → '쿠팡 (간식,'"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:49:01",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/3 수험색 격려 선물: 비고 '쿠팡 (간식,' → '쿠팡 (간식, 편지지)'"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:49:13",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/3 수험색 격려 선물: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:49:27",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/3 수험색 격려 선물: 결제자 (빈칸) → '준상'"
+   ]
+  },
+  {
+   "t": "2026-11-03T08:50:28",
+   "u": "user2",
+   "a": "예산항목 삭제",
+   "d": [
+    "예산항목 삭제: -"
+   ]
+  },
+  {
+   "t": "2026-11-03T09:11:25",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/3 수험색 격려 선물: 출력 체크 해제"
+   ]
+  },
+  {
+   "t": "2026-11-03T09:11:26",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/3 수험색 격려 선물: 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-03T09:11:28",
+   "u": "user2",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/1 생일자 케익: 출력 체크",
+    "영수증 11/1 임원 식사: 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-06T14:04:53",
+   "u": "user2",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/1 생일자 케익: 영수증 출력 빈칸 → ✓",
+    "영수증 11/1 생일자 케익: 사진 +1장"
+   ]
+  },
+  {
+   "t": "2026-11-06T14:04:53",
+   "u": "user2",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/1 생일자 케익: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-06T14:05:04",
+   "u": "user2",
+   "a": "영수증 사진 삭제",
+   "d": [
+    "11/1 생일자 케익: 영수증 출력 ✓ → 빈칸",
+    "영수증 11/1 생일자 케익: 사진 -1장"
+   ]
+  },
+  {
+   "t": "2026-11-06T14:05:17",
+   "u": "user2",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/1 생일자 케익: 영수증 출력 빈칸 → ✓",
+    "영수증 11/1 생일자 케익: 사진 +1장"
+   ]
+  },
+  {
+   "t": "2026-11-06T14:05:17",
+   "u": "user2",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/1 생일자 케익: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-06T14:05:34",
+   "u": "user2",
+   "a": "영수증 확인 완료",
+   "d": [
+    "영수증 11/1 생일자 케익: 확인 완료"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:29:09",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "추가: 10/31 (적요 없음) (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:29:22",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "10/31 특새 간식 지원비: 적요 (빈칸) → '특새 간식 지원비'"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:29:32",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "10/31 특새 간식 지원비: 수입금액 (빈칸) → 87,840"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:31:40",
+   "u": "wnstk",
+   "a": "사진으로 새 내역 만들기",
+   "d": [
+    "추가: 10/15 (적요 없음) (지출 87,840원)",
+    "영수증 10/15 (적요 없음): 사진 +1장, 출력 체크, 새 줄 표시 켜짐"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:31:51",
+   "u": "wnstk",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "10/15 (적요 없음): 예산항목 (빈칸) → '특별행사간식'"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:31:55",
+   "u": "wnstk",
+   "a": "내역 적요 수정",
+   "d": [
+    "10/15 특별새벽기도 간식: 적요 (빈칸) → '특별새벽기도 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:32:04",
+   "u": "wnstk",
+   "a": "내역 비고 수정",
+   "d": [
+    "10/15 특별새벽기도 간식: 비고 '쿠팡(주)' → '쿠팡(도넛)'"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:32:10",
+   "u": "wnstk",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 10/15 특별새벽기도 간식: 출력 체크 해제"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:32:21",
+   "u": "wnstk",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 10/15 특별새벽기도 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:32:35",
+   "u": "wnstk",
+   "a": "전체 일자순 정렬",
+   "d": [
+    "내역 순서를 바꿈"
+   ]
+  },
+  {
+   "t": "2026-11-08T11:32:42",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "10/15 특별새벽기도 간식: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-08T12:50:08",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11/3 (적요 없음) (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-08T12:50:18",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "11/3 청년부 예산 청구: 적요 (빈칸) → '청년부 예산 청구'"
+   ]
+  },
+  {
+   "t": "2026-11-08T12:50:22",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "11/3 청년부 예산 청구: 수입금액 (빈칸) → 540,000"
+   ]
+  },
+  {
+   "t": "2026-11-08T12:50:52",
+   "u": "wnstk",
+   "a": "지우기",
+   "d": [
+    "11/3 청년부 예산 청구: 수입금액 540,000 → (빈칸)"
+   ]
+  },
+  {
+   "t": "2026-11-08T12:50:55",
+   "u": "wnstk",
+   "a": "셀 편집",
+   "d": [
+    "11/3 청년부 예산 청구: 수입금액 (빈칸) → 502,000"
+   ]
+  },
+  {
+   "t": "2026-11-13T13:26:53",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/3 수험색 격려 선물: 송금 완료 완료"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:36:53",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/1 임원 식사: 결제자 (빈칸) → '찬조'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:37:29",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11월 야유회 횝 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:37:34",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11월 야유회 회비: 적요 '야유회 횝' → '야유회 회비'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:37:44",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11월 야유회 티켓비 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:37:55",
+   "u": "user2",
+   "a": "붙여넣기",
+   "d": [
+    "추가: 11월 청년부 예산 청구 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:38:07",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11월 야유회 식사 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:38:13",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11월 야유회 간식 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:38:24",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11월 야유회 회비: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:38:25",
+   "u": "user2",
+   "a": "붙여넣기",
+   "d": [
+    "11월 야유회 티켓비: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:38:27",
+   "u": "user2",
+   "a": "붙여넣기",
+   "d": [
+    "11월 야유회 식사: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:38:27",
+   "u": "user2",
+   "a": "붙여넣기",
+   "d": [
+    "11월 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:44:09",
+   "u": "user2",
+   "a": "사진으로 새 내역 만들기",
+   "d": [
+    "추가: 11/15 (적요 없음) (지출 32,500원)",
+    "추가: 11월 (적요 없음) (지출 357,500원)",
+    "추가: 11월 (적요 없음) (지출 327,503원)",
+    "추가: 11/15 (적요 없음) (지출 45,500원)",
+    "추가: 11/15 (적요 없음) (지출 15,000원)",
+    "추가: 11/15 (적요 없음) (지출 98,100원)",
+    "… 외 8건"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:44:32",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 간식: 적요 (빈칸) → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:44:41",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:44:47",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:05",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 간식: 적요 (빈칸) → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:10",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 간식: 적요 (빈칸) → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:15",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 식사: 적요 (빈칸) → '야유회 식사'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:22",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 간식: 적요 (빈칸) → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:25",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:26",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:26",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 식사: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:28",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:28",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:34",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:36",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 식사: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:37",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:53",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '(주)호텔롯데 롯데월' → '(주)호텔롯데롯데월드'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:54",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 식사: 비고 '(주)호텔롯데 롯데월' → '(주)호텔롯데롯데월드'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:45:55",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '(주)호텔롯데 롯데월' → '(주)호텔롯데롯데월드'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:35",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11월 (적요 없음): 비고 '어드벤처' → (빈칸)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:35",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11월 (적요 없음): 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:41",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11월 (적요 없음): 비고 '국 어드벤처' → '롯데월드 티켓'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:44",
+   "u": "user2",
+   "a": "내역 비고 수정",
+   "d": [
+    "11월 (적요 없음): 비고 (빈칸) → '롯데월드 티켓'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:49",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11월 야유회 티켓비: 적요 (빈칸) → '야유회 티켓비'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:50",
+   "u": "user2",
+   "a": "내역 적요 수정",
+   "d": [
+    "11월 야유회 티켓비: 적요 (빈칸) → '야유회 티켓비'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:52",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11월 야유회 티켓비: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:46:52",
+   "u": "user2",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11월 야유회 티켓비: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:47:01",
+   "u": "user2",
+   "a": "내역 금액 수정",
+   "d": [
+    "11월 야유회 티켓비: 지출금액 327,503 → 327,500"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:47:08",
+   "u": "user2",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11월 야유회 티켓비: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:47:18",
+   "u": "user2",
+   "a": "내역 금액 수정",
+   "d": [
+    "11월 야유회 티켓비: 지출금액 327,500 → 357,500"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:47:59",
+   "u": "user2",
+   "a": "영수증 확인 완료",
+   "d": [
+    "영수증 11월 야유회 티켓비: 확인 완료"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:48:14",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/15 야유회 티켓비: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:48:15",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/15 야유회 티켓비: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:48:23",
+   "u": "user2",
+   "a": "행 삭제",
+   "d": [
+    "삭제: 11월 야유회 간식 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:48:26",
+   "u": "user2",
+   "a": "행 삭제",
+   "d": [
+    "삭제: 11월 야유회 식사 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:48:31",
+   "u": "user2",
+   "a": "행 삭제",
+   "d": [
+    "삭제: 11월 야유회 티켓비 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:58:30",
+   "u": "user2",
+   "a": "내역 날짜 수정",
+   "d": [
+    "11/15 청년부 예산 청구: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-18T14:58:41",
+   "u": "user2",
+   "a": "내역 날짜 수정",
+   "d": [
+    "11월 청년부 예산 청구: 일 15일 → (빈칸)"
+   ]
+  },
+  {
+   "t": "2026-11-18T15:12:26",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/15 야유회 티켓비: 비고 '롯데월드 티켓' → '롯데월드 티켓 (10장)'"
+   ]
+  },
+  {
+   "t": "2026-11-18T15:30:58",
+   "u": "user2",
+   "a": "공유 링크",
+   "d": [
+    "공유 링크 추가"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:04:43",
+   "u": "jun",
+   "a": "사진으로 새 내역 만들기",
+   "d": [
+    "추가: 11/15 (적요 없음) (지출 151,700원)",
+    "추가: 11월 (적요 없음) (지출 1,142,200원)",
+    "추가: 11/15 (적요 없음) (지출 43,900원)",
+    "추가: 11월 (적요 없음) (지출 36,000원)",
+    "영수증 11/15 (적요 없음): 사진 +1장, 출력 체크, 새 줄 표시 켜짐",
+    "영수증 11월 (적요 없음): 사진 +1장, 출력 체크, 새 줄 표시 켜짐",
+    "… 외 2건"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:05:14",
+   "u": "jun",
+   "a": "내역 금액 수정",
+   "d": [
+    "11/15 (적요 없음): 지출금액 151,700 → 150,700"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:05:30",
+   "u": "jun",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 식사: 적요 (빈칸) → '야유회 식사'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:05:33",
+   "u": "jun",
+   "a": "영수증 확인 완료",
+   "d": [
+    "영수증 11/15 야유회 식사: 확인 완료"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:05:43",
+   "u": "jun",
+   "a": "내역 금액 수정",
+   "d": [
+    "11/15 야유회 식사: 지출금액 150,700 → 15,700"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:00",
+   "u": "jun",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 간식: 적요 '야유회 식사' → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:02",
+   "u": "jun",
+   "a": "영수증 스캔 보정",
+   "d": [
+    "영수증 11/15 (적요 없음): 사진 스캔 보정"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:08",
+   "u": "jun",
+   "a": "영수증 스캔 보정",
+   "d": [
+    "영수증 11/15 야유회 간식: 사진 스캔 보정"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:24",
+   "u": "jun",
+   "a": "내역 적요 수정",
+   "d": [
+    "11/15 야유회 간식: 적요 (빈칸) → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:27",
+   "u": "jun",
+   "a": "영수증 확인 완료",
+   "d": [
+    "영수증 11/15 야유회 간식: 확인 완료"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:37",
+   "u": "jun",
+   "a": "내역 금액 수정",
+   "d": [
+    "11월 (적요 없음): 지출금액 1,142,200 → 142,200"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:40",
+   "u": "jun",
+   "a": "내역 적요 수정",
+   "d": [
+    "11월 야유회 식사: 적요 (빈칸) → '야유회 식사'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:50",
+   "u": "jun",
+   "a": "내역 적요 수정",
+   "d": [
+    "11월 야유회 간식: 적요 (빈칸) → '야유회 간식'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:56",
+   "u": "jun",
+   "a": "영수증 스캔 보정",
+   "d": [
+    "영수증 11월 야유회 간식: 사진 스캔 보정"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:06:59",
+   "u": "jun",
+   "a": "영수증 확인 완료",
+   "d": [
+    "영수증 11월 야유회 식사: 확인 완료"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:00",
+   "u": "jun",
+   "a": "영수증 스캔 보정",
+   "d": [
+    "영수증 11월 야유회 식사: 사진 스캔 보정"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:06",
+   "u": "jun",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:07",
+   "u": "jun",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11/15 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:07",
+   "u": "jun",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11월 야유회 식사: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:08",
+   "u": "jun",
+   "a": "내역 예산항목 수정",
+   "d": [
+    "11월 야유회 간식: 예산항목 (빈칸) → '야유회'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:45",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11월 순모임 간식 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:07:50",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 순모임 간식: 지출금액 (빈칸) → 31,200"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:08:00",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 순모임 간식: 예산항목 (빈칸) → '순모임'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:08:02",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/22 순모임 간식: 일 (빈칸) → 22일"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:08:06",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/22 순모임 간식: 결제자 (빈칸) → '준상'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:08:40",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/22 순모임 간식: 비고 (빈칸) → '프롬더스크래치'"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:09:48",
+   "u": "jun",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/22 순모임 간식: 영수증 출력 빈칸 → ✓",
+    "영수증 11/22 순모임 간식: 사진 +1장, 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:09:49",
+   "u": "jun",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/22 순모임 간식: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:10:00",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/15 야유회 식사: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-22T20:10:02",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/15 야유회 간식: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:14",
+   "u": "jun",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/3 청년부 예산 청구: 영수증 출력 빈칸 → ✓",
+    "영수증 11/3 청년부 예산 청구: 사진 +1장, 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:14",
+   "u": "jun",
+   "a": "영수증 글자 인식",
+   "d": [
+    "11/3 청년부 예산 청구: 비고 (빈칸) → '자조 + 100,000'",
+    "영수증 11/3 청년부 예산 청구: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:19",
+   "u": "jun",
+   "a": "영수증 사진 삭제",
+   "d": [
+    "11/3 청년부 예산 청구: 영수증 출력 ✓ → 빈칸",
+    "영수증 11/3 청년부 예산 청구: 사진 -1장"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:26",
+   "u": "jun",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/3 청년부 예산 청구: 영수증 출력 빈칸 → ✓",
+    "영수증 11/3 청년부 예산 청구: 사진 +1장"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:26",
+   "u": "jun",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:27",
+   "u": "jun",
+   "a": "실행 취소: 영수증 사진 추가",
+   "d": [
+    "11/3 청년부 예산 청구: 영수증 출력 ✓ → 빈칸",
+    "영수증 11/3 청년부 예산 청구: 사진 -1장"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:43",
+   "u": "jun",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:47",
+   "u": "jun",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 식사: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:57",
+   "u": "jun",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:28:58",
+   "u": "jun",
+   "a": "새 줄 확인",
+   "d": [
+    "영수증 11/15 야유회 간식: 새 줄 표시 해제"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:29:55",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/3 청년부 예산 청구: 비고 '자조 + 100,000' → (빈칸)"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:43:44",
+   "u": "jun",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 출력 체크 해제"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:43:51",
+   "u": "jun",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/3 청년부 예산 청구: 영수증 출력 빈칸 → ✓",
+    "영수증 11/3 청년부 예산 청구: 사진 +1장, 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:43:51",
+   "u": "jun",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:43:57",
+   "u": "jun",
+   "a": "영수증 사진 추가",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 사진 +1장"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:43:58",
+   "u": "jun",
+   "a": "영수증 글자 인식",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:44:10",
+   "u": "jun",
+   "a": "영수증 사진 삭제",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 사진 -1장"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:44:12",
+   "u": "jun",
+   "a": "영수증 사진 삭제",
+   "d": [
+    "11/3 청년부 예산 청구: 영수증 출력 ✓ → 빈칸",
+    "영수증 11/3 청년부 예산 청구: 사진 -1장"
+   ]
+  },
+  {
+   "t": "2026-11-22T23:44:22",
+   "u": "jun",
+   "a": "영수증 출력 선택",
+   "d": [
+    "영수증 11/3 청년부 예산 청구: 출력 체크 해제"
+   ]
+  },
+  {
+   "t": "2026-11-23T13:07:31",
+   "u": "user2",
+   "a": "청구 예산",
+   "d": [
+    "청구 '토너먼트대회' 11월 0 → 500,000"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:42:41",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 야유회 회비: 수입금액 (빈칸) → 40,000"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:42:45",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 야유회 회비: 수입금액 40,000 → 340,000"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:42:53",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/15 야유회 회비: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:42:54",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/15 청년부 예산 청구: 일 (빈칸) → 15일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:42:59",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/15 청년부 예산 청구: 수입금액 (빈칸) → 56"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:43:25",
+   "u": "jun",
+   "a": "청구 예산",
+   "d": [
+    "청구 '토너먼트대회' 11월 500,000 → 550,000"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:43:31",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/15 청년부 예산 청구: 수입금액 56 → 550,000"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:45:41",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11월 마중물 기도회 식사 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:45:46",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 마중물 기도회 식사: 지출금액 (빈칸) → 64,100"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:45:51",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 마중물 기도회 식사: 예산항목 (빈칸) → '마중'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:45:57",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11월 마중물 기도회 식사: 예산항목 '마중' → '마중물기도회'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:00",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/20 마중물 기도회 식사: 일 (빈칸) → 20일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:03",
+   "u": "jun",
+   "a": "붙여넣기",
+   "d": [
+    "추가: 11/20 마중물 기도회 식사 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:07",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/25 마중물 기도회 식사: 일 20일 → 25일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:13",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/27 마중물 기도회 식사: 일 25일 → 27일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:28",
+   "u": "jun",
+   "a": "붙여넣기",
+   "d": [
+    "11/27 마중물 기도회 식사: 지출금액 (빈칸) → 64,100"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:30",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/20 마중물 기도회 식사: 지출금액 64,100 → 30,700"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:36",
+   "u": "jun",
+   "a": "행 이동",
+   "d": [
+    "내역 순서를 바꿈"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:46:54",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/20 마중물 기도회 식사: 비고 (빈칸) → '버거킹'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:47:03",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/27 마중물 기도회 식사: 비고 (빈칸) → '한솥도시락'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:47:11",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/20 마중물 기도회 식사: 비고 '버거킹' → '버거킹 (3개)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:47:15",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/27 마중물 기도회 식사: 비고 '한솥도시락' → '한솥도시락 (8개)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:47:54",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '(주)호u데 것더櫬드' → '롯데월드 스낵산호세'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:48:09",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '디저E스트' → '디트 (커피)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:48:20",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '롯데월드 스낵산호세' → '롯데월드 스(츄러스)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:48:23",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '롯데월드 스(츄러스)' → '롯데월드 (츄러스)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:48:35",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '디트 (커피)' → '디저티스트 (커피)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:48:46",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 식사: 비고 '회호믿렛데 렛cl牋드' → '롯데월드 라라코스트'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:49:00",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 'ilt크) 1슴 109114오 (무)…' → '픽베이크 (커피)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:49:55",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '(주)호텔롯데롯데월드' → '롯데월드 (아이스크림)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:50:05",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 식사: 비고 '(주)호텔롯데롯데월드' → '롯데월드 (케밥)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:50:23",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '(주)호텔롯데롯데월드' → '롯데월드  (츄러스)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:50:30",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 티켓비: 비고 '롯데월드 티켓' → '롯데월드 티켓 (10장)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:50:57",
+   "u": "jun",
+   "a": "내역 비고 수정",
+   "d": [
+    "11/15 야유회 간식: 비고 '(주)호텔롯데롯데월드' → '롯데월드 (핫도그)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:51:46",
+   "u": "jun",
+   "a": "붙여넣기",
+   "d": [
+    "추가: 11월 마중물 기도회 식사 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:51:49",
+   "u": "jun",
+   "a": "붙여넣기",
+   "d": [
+    "추가: 11월 마중물 기도회 식사 (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:51:52",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/13 마중물 기도회 식사: 일 (빈칸) → 13일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:51:55",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/13 마중물 기도회 식사: 일 (빈칸) → 13일"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:51:59",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/13 마중물 기도회 식사: 지출금액 (빈칸) → 17,500"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:52:01",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/13 마중물 기도회 식사: 지출금액 (빈칸) → 22,000"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:52:12",
+   "u": "jun",
+   "a": "셀 편집",
+   "d": [
+    "11/13 마중물 기도회 식사: 비고 (빈칸) → 'BHC (치킨)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:52:13",
+   "u": "jun",
+   "a": "붙여넣기",
+   "d": [
+    "11/13 마중물 기도회 식사: 비고 (빈칸) → 'BHC (치킨)'"
+   ]
+  },
+  {
+   "t": "2026-11-28T23:52:19",
+   "u": "jun",
+   "a": "일자순 정렬",
+   "d": [
+    "내역 순서를 바꿈"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:11:37",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "추가: 11/30 (적요 없음) (금액 없음)"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:11:44",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/30 (적요 없음): 예산항목 (빈칸) → '여름'"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:11:50",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/30 (적요 없음): 예산항목 '여름' → '여름수련회'"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:12:07",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/30 여름수련회 대관료 예약금: 적요 (빈칸) → '여름수련회 대관료 예약금'"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:12:11",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/30 여름수련회 대관료 예약금: 지출금액 (빈칸) → 80,000"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:12:13",
+   "u": "user2",
+   "a": "셀 편집",
+   "d": [
+    "11/30 여름수련회 대관료 예약금: 지출금액 80,000 → 800,000"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:12:22",
+   "u": "user2",
+   "a": "영수증 사진 추가",
+   "d": [
+    "11/30 여름수련회 대관료 예약금: 영수증 출력 빈칸 → ✓",
+    "영수증 11/30 여름수련회 대관료 예약금: 사진 +1장, 출력 체크"
+   ]
+  },
+  {
+   "t": "2026-12-07T14:12:22",
+   "u": "user2",
+   "a": "영수증 글자 인식",
+   "d": [
+    "11/30 여름수련회 대관료 예약금: 비고 (빈칸) → '(주) 타운웍스'",
+    "영수증 11/30 여름수련회 대관료 예약금: 글자 인식 결과"
+   ]
+  },
+  {
+   "t": "2026-12-17T16:38:08",
+   "u": "user2",
+   "a": "공유 링크",
+   "d": [
+    "공유 링크 변경"
+   ]
+  },
+  {
+   "t": "2026-12-18T08:53:58",
+   "u": "jun",
+   "a": "장부 설정",
+   "d": [
+    "연도 2026년 → 2025년"
+   ]
+  },
+  {
+   "t": "2026-12-18T08:54:05",
+   "u": "jun",
+   "a": "장부 설정",
+   "d": [
+    "연도 2025년 → 2026년"
+   ]
+  }
+ ]
+}
